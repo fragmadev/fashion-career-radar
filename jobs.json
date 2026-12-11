@@ -12,7 +12,9 @@
     "country_it": "Italia",
     "experience_it": "Profilo junior; requisiti completi da verificare",
     "verification_note": "Annuncio attribuito a Ragno su LinkedIn, indicizzato di recente; candidatura e requisiti completi non confermati.",
-    "checked_at": "2026-12-11T02:13:30.687Z"
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "public_code": "IT-006",
+    "brand_website": "https://www.ragno.eu/"
   },
   {
     "id": "adhr-prato-ufficio-stile",
@@ -32,7 +34,9 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Esperienza nella mansione oppure formazione in moda e abbigliamento",
     "verification_note": "Copia su WorkMundi pubblicata il 9 dicembre; fonte originale e candidatura non confermate.",
-    "checked_at": "2026-12-11T02:13:30.687Z"
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "public_code": "IT-005",
+    "brand_website": "https://www.adhr.it/"
   },
   {
     "id": "haddad-690846",
@@ -77,7 +81,9 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-007",
+    "brand_website": "https://www.haddad.com/"
   },
   {
     "id": "haddad-690793",
@@ -121,7 +127,9 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-006",
+    "brand_website": "https://www.haddad.com/"
   },
   {
     "id": "haddad-1694164",
@@ -163,7 +171,9 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-005",
+    "brand_website": "https://www.haddad.com/"
   },
   {
     "id": "kapuz-af6ca87c",
@@ -184,7 +194,8 @@
     "country_it": "Portogallo",
     "experience_it": "Neodiplomato/neolaureato o con poca esperienza",
     "verification_note": "Annuncio e istruzioni di candidatura presenti su Emprego.com; invio non testato. Lingue non specificate; ruolo tecnico secondario.",
-    "checked_at": "2026-12-11T02:13:30.687Z"
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "public_code": "PT-002"
   },
   {
     "id": "ny-apparel-4475851338",
@@ -225,7 +236,8 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-008"
   },
   {
     "id": "ash-12411975",
@@ -246,7 +258,9 @@
     "contract_it": "Tempo determinato, tempo pieno",
     "experience_it": "Meno di 2 anni",
     "verification_note": "Annuncio aziendale aggiornato il 3 dicembre; pulsante di risposta presente, procedura finale non testata. Lingue non specificate.",
-    "checked_at": "2026-12-11T01:59:58.845Z"
+    "checked_at": "2026-12-11T01:59:58.845Z",
+    "public_code": "IT-004",
+    "brand_website": "https://www.ash.com/"
   },
   {
     "id": "zippy-12396290",
@@ -274,7 +288,9 @@
       "Padronanza dell’inglese (livello non specificato)"
     ],
     "verification_note": "Annuncio aziendale aggiornato il 27 novembre, pulsante candidatura presente; invio finale non testato.",
-    "checked_at": "2026-12-11T01:59:58.845Z"
+    "checked_at": "2026-12-11T01:59:58.845Z",
+    "public_code": "PT-001",
+    "brand_website": "https://zippyonline.com/"
   },
   {
     "id": "lucky-brand-400253",
@@ -309,7 +325,9 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-002",
+    "brand_website": "https://www.luckybrand.com/"
   },
   {
     "id": "premier-397721",
@@ -344,7 +362,8 @@
           "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
         }
       ]
-    }
+    },
+    "public_code": "US-003"
   },
   {
     "id": "reflex-399421",
@@ -387,7 +406,8 @@
           "url": "https://www.ellis.com/visa-sponsors/reflex-performance-resources-inc/h1b"
         }
       ]
-    }
+    },
+    "public_code": "US-004"
   },
   {
     "id": "apc-217JFQW",
@@ -414,7 +434,9 @@
     "experience_it": "Prima esperienza in studio creativo preferenziale",
     "salary_it": "30.000–32.000 € annui",
     "verification_note": "Descrizione disponibile su fonte secondaria; candidatura originale non confermata. Requisito linguistico non esplicitato.",
-    "checked_at": "2026-12-11T01:47:59.233Z"
+    "checked_at": "2026-12-11T01:47:59.233Z",
+    "public_code": "FR-001",
+    "brand_website": "https://www.apc.fr/"
   },
   {
     "id": "manpower-1073461",
@@ -439,7 +461,9 @@
     ],
     "salary_it": "25.000–30.000 € annui",
     "verification_note": "Annuncio ufficiale consultato con pulsante di candidatura; procedura finale non testata.",
-    "checked_at": "2026-12-11T01:47:59.233Z"
+    "checked_at": "2026-12-11T01:47:59.233Z",
+    "public_code": "IT-003",
+    "brand_website": "https://www.manpower.it/"
   },
   {
     "id": "bridal-campania",
@@ -458,7 +482,8 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Non accertata",
     "verification_note": "Link a risultati di ricerca; azienda anonima, fonte originale e attualità non confermate. La pagina aperta mostra una copia datata maggio 2026.",
-    "checked_at": "2026-12-11T01:47:59.233Z"
+    "checked_at": "2026-12-11T01:47:59.233Z",
+    "public_code": "IT-002"
   },
   {
     "id": "lisa-international-nyu",
@@ -508,7 +533,8 @@
           "url": "https://lcaexplorer.com/employers/lisa-international-inc"
         }
       ]
-    }
+    },
+    "public_code": "US-001"
   },
   {
     "id": "soquesto-junior-modedesigner",
@@ -541,7 +567,9 @@
     "experience_it": "Posizione junior, nessun minimo di anni indicato",
     "languages_it": [
       "Buona padronanza dell’inglese scritto e parlato"
-    ]
+    ],
+    "public_code": "DE-001",
+    "brand_website": "https://www.soquesto.de/"
   },
   {
     "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
@@ -566,7 +594,9 @@
     "country_it": "Regno Unito",
     "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
     "experience_it": "Precedente esperienza come assistente designer o equivalente; nessun minimo di anni indicato nella fonte secondaria, requisiti da confermare.",
-    "languages_it": null
+    "languages_it": null,
+    "public_code": "GB-001",
+    "brand_website": "https://www.riverisland.com/"
   },
   {
     "id": "gucci-R174050",
@@ -608,7 +638,9 @@
       "Italiano fluente",
       "Inglese fluente"
     ],
-    "salary_it": "32.000 € lordi annui"
+    "salary_it": "32.000 € lordi annui",
+    "public_code": "IT-001",
+    "brand_website": "https://www.gucci.com/"
   },
   {
     "id": "country-road-1001570",
@@ -640,6 +672,8 @@
     "country_it": "Australia",
     "contract_it": "Tempo pieno",
     "experience_it": "Precedente esperienza junior nel design o equivalente; nessun minimo di anni indicato.",
-    "languages_it": null
+    "languages_it": null,
+    "public_code": "AU-001",
+    "brand_website": "https://www.countryroad.com.au/"
   }
 ]
