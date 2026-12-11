@@ -1,5 +1,233 @@
 [
   {
+    "id": "ragno-junior-stile",
+    "title": "Addetto/a ufficio stile",
+    "employer": "Ragno",
+    "category": "design",
+    "application_url": "https://it.linkedin.com/jobs/view/addetto-a-ufficio-stile-prato-sesia-at-ragno-4495842787",
+    "status": "unverified",
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Addetto ufficio stile junior",
+    "city_it": "Prato Sesia (NO)",
+    "country_it": "Italia",
+    "experience_it": "Profilo junior; requisiti completi da verificare",
+    "verification_note": "Annuncio attribuito a Ragno su LinkedIn, indicizzato di recente; candidatura e requisiti completi non confermati.",
+    "checked_at": "2026-12-11T02:13:30.687Z"
+  },
+  {
+    "id": "adhr-prato-ufficio-stile",
+    "title": "Impiegata/o Ufficio Stile Junior",
+    "employer": "ADHR",
+    "category": "design",
+    "application_url": "https://www.workmundi.com/vaga/YWR6dW5hOjU5OTYyOTU2MjY",
+    "status": "unverified",
+    "requirements": [
+      "Ricerca filati e tendenze",
+      "Disegno prodotto"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Addetto ufficio stile junior",
+    "city_it": "Poggio a Caiano (PO)",
+    "country_it": "Italia",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Esperienza nella mansione oppure formazione in moda e abbigliamento",
+    "verification_note": "Copia su WorkMundi pubblicata il 9 dicembre; fonte originale e candidatura non confermate.",
+    "checked_at": "2026-12-11T02:13:30.687Z"
+  },
+  {
+    "id": "haddad-690846",
+    "title": "Assistant Designer",
+    "employer": "Haddad Brands",
+    "category": "design",
+    "software": [
+      "Adobe Creative Suite"
+    ],
+    "published_at": "2026-12-09",
+    "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/690846",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in design della moda",
+      "Disegno CAD e schede tecniche",
+      "Capacità organizzative e comunicative"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Assistente stilista",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno, in presenza",
+    "experience_it": "Almeno 1 anno di esperienza pertinente oppure esperienza formativa significativa",
+    "salary_it": "60.000–65.000 $ annui",
+    "verification_note": "Annuncio aziendale e pulsante Apply presenti; modulo finale non testato.",
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Haddad Brands (ragione sociale da confermare)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "haddad-690793",
+    "title": "Assistant Graphic Designer",
+    "employer": "Haddad Brands",
+    "category": "design",
+    "software": [
+      "Adobe Creative Suite"
+    ],
+    "published_at": "2026-12-09",
+    "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/690793",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in grafica, illustrazione, belle arti o affine",
+      "Sviluppo grafiche stagionali e schede tecniche"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Assistente designer grafico",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno, in presenza",
+    "experience_it": "Almeno 1 anno di esperienza pertinente oppure esperienza formativa significativa",
+    "salary_it": "60.000–65.000 $ annui",
+    "verification_note": "Annuncio aziendale e pulsante Apply presenti; modulo finale non testato.",
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Haddad Brands (ragione sociale da confermare)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "haddad-1694164",
+    "title": "Assistant Technical Designer",
+    "employer": "Haddad Brands",
+    "category": "product",
+    "published_at": "2026-12-09",
+    "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1694164",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in design della moda",
+      "Modellistica, vestibilità e costruzione dei capi",
+      "Conoscenza di tessuti e tecniche di cucitura"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Assistente designer tecnico",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "contract_it": "In presenza; durata non indicata",
+    "experience_it": "Almeno 1 anno come assistente designer tecnico",
+    "salary_it": "60.000–65.000 $ annui",
+    "verification_note": "Annuncio aziendale presente; candidatura finale e esperienza tecnica specifica da accertare.",
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Haddad Brands (ragione sociale da confermare)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kapuz-af6ca87c",
+    "title": "Modelista (Júnior)",
+    "employer": "Kapuz Portugal",
+    "category": "product",
+    "deadline": "2026-12-31",
+    "application_url": "https://emprego.com/pt-BR/jobs/modelista-junior-af6ca87c-3708-4059-bac7-2967d5eafc8e",
+    "status": "unverified",
+    "requirements": [
+      "Formazione in modellistica o design della moda",
+      "Costruzione capi e lettura schede tecniche",
+      "Software di modellistica preferenziale"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Modellista junior",
+    "city_it": "Viana do Castelo",
+    "country_it": "Portogallo",
+    "experience_it": "Neodiplomato/neolaureato o con poca esperienza",
+    "verification_note": "Annuncio e istruzioni di candidatura presenti su Emprego.com; invio non testato. Lingue non specificate; ruolo tecnico secondario.",
+    "checked_at": "2026-12-11T02:13:30.687Z"
+  },
+  {
+    "id": "ny-apparel-4475851338",
+    "title": "Assistant Fashion Designer",
+    "employer": "New York Apparel Design",
+    "category": "design",
+    "software": [
+      "Adobe Photoshop",
+      "Adobe Illustrator"
+    ],
+    "application_url": "https://www.linkedin.com/jobs/view/assistant-fashion-designer-at-new-york-apparel-design-4475851338",
+    "status": "unverified",
+    "requirements": [
+      "Disegno tecnico e posizionamento stampe"
+    ],
+    "first_seen": "2026-12-11T02:13:30.687Z",
+    "title_it": "Assistente stilista moda donna",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "Un anno di esperienza sufficiente secondo la descrizione indicizzata",
+    "verification_note": "Risultato indicizzato due mesi fa; pagina non accessibile, validità e requisiti completi da confermare.",
+    "checked_at": "2026-12-11T02:13:30.687Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "New York Apparel Design (ragione sociale non confermata)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
+  },
+  {
     "id": "ash-12411975",
     "title": "Ufficio Stile",
     "employer": "ASH",
@@ -62,7 +290,26 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "Presente nell’elenco StyleCareers consultato; pagina di dettaglio non accessibile, requisiti e candidatura da confermare. Link all’elenco.",
-    "checked_at": "2026-12-11T01:59:58.845Z"
+    "checked_at": "2026-12-11T01:59:58.845Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Lucky Brand (entità legale non confermata)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
   },
   {
     "id": "premier-397721",
@@ -78,7 +325,26 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
-    "checked_at": "2026-12-11T01:59:58.845Z"
+    "checked_at": "2026-12-11T01:59:58.845Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Premier Brands Group Holdings (entità legale non confermata)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Non verificato nei dati governativi",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
   },
   {
     "id": "reflex-399421",
@@ -94,7 +360,34 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
-    "checked_at": "2026-12-11T01:59:58.845Z"
+    "checked_at": "2026-12-11T01:59:58.845Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Reflex Performance Resources, Inc. (entità da confermare)",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Fonte secondaria: LCA I-200-26037-625592, Junior Fashion Designer, New York, certificata nel 2026, 52.500 $ annui.",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        },
+        {
+          "label": "H1BPerm – fonte secondaria",
+          "url": "https://h1bperm.com/employer/reflex-performance-resources"
+        },
+        {
+          "label": "Ellis – fonte secondaria",
+          "url": "https://www.ellis.com/visa-sponsors/reflex-performance-resources-inc/h1b"
+        }
+      ]
+    }
   },
   {
     "id": "apc-217JFQW",
@@ -192,7 +485,30 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Profilo a inizio carriera; nessun minimo indicato",
     "verification_note": "Annuncio disponibile sul portale NYU; candidatura tramite portale o email non testata. Diritto al lavoro negli USA da verificare.",
-    "checked_at": "2026-12-11T01:47:59.233Z"
+    "checked_at": "2026-12-11T01:47:59.233Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Lisa International, Inc.",
+      "requirement_it": "Autorizzazione al lavoro e condizioni di sponsorizzazione non accertate.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Fonte secondaria: LCA I-200-14076-251934, Designer, New York, certificata nel 2014, 43.680 $ annui.",
+      "note_it": "Consultazione dei portali governativi non riuscita; nessuna conclusione sulla disponibilità attuale.",
+      "checked_at": "2026-12-11T02:13:30.687Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "Department of Labor – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        },
+        {
+          "label": "LCA Explorer – fonte secondaria",
+          "url": "https://lcaexplorer.com/employers/lisa-international-inc"
+        }
+      ]
+    }
   },
   {
     "id": "soquesto-junior-modedesigner",
