@@ -62,5 +62,65 @@
     "verified_at": "2026-12-11T00:44:43.339Z",
     "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
     "status": "active"
+  },
+  {
+    "id": "soquesto-junior-modedesigner",
+    "title": "Junior Modedesigner*in (m/w/x)",
+    "employer": "Soquesto",
+    "city": "Warendorf",
+    "country": "Germany",
+    "category": "design",
+    "contract": "Employment; duration unspecified",
+    "experience": "No minimum years stated; junior role",
+    "languages": [
+      "English proficient written and spoken"
+    ],
+    "software": [
+      "Adobe Illustrator"
+    ],
+    "verified_at": "2026-12-11T01:22:52.975Z",
+    "application_url": "https://www.soquesto.de/soquesto/jobs/",
+    "status": "active"
+  },
+  {
+    "id": "jumbo-factorial-329364",
+    "title": "Diseñador/a Gráfico y Textil Junior",
+    "employer": "Jumbo Group",
+    "city": "Barcelona",
+    "country": "Spain",
+    "category": "design",
+    "contract": "Permanent, full time, hybrid",
+    "experience": "Textile and graphic design experience; no minimum years specified",
+    "languages": [
+      "English B2 or higher"
+    ],
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "verified_at": "2026-12-11T01:22:52.975Z",
+    "application_url": "https://jumboplay.factorial.es/embed/job_posting/disenador-a-grafico-y-textil-junior-329364",
+    "status": "active"
+  },
+  {
+    "id": "soquesto-product-assistant",
+    "title": "Assistenz Produktmanagement / Einkauf Fashion (m/w/x) Warengruppe Textil",
+    "employer": "Soquesto",
+    "city": "Warendorf",
+    "country": "Germany",
+    "category": "product",
+    "contract": "Employment; duration unspecified",
+    "experience": "Career starters explicitly welcome",
+    "languages": [
+      "Very good German",
+      "Very good English"
+    ],
+    "software": [
+      "Adobe Illustrator",
+      "MS Office"
+    ],
+    "verified_at": "2026-12-11T01:22:52.975Z",
+    "application_url": "https://www.soquesto.de/soquesto/jobs/",
+    "status": "active"
   }
 ]
