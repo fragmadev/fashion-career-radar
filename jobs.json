@@ -1,5 +1,38 @@
 [
   {
+    "id": "soquesto-junior-modedesigner",
+    "title": "Junior Modedesigner*in (m/w/x)",
+    "employer": "Soquesto",
+    "city": "Warendorf",
+    "country": "Germany",
+    "category": "design",
+    "contract": "Employment; duration unspecified",
+    "experience": "No minimum years stated; junior role",
+    "languages": [
+      "English proficient written and spoken"
+    ],
+    "software": [
+      "Adobe Illustrator"
+    ],
+    "verified_at": "2026-12-11T01:22:52.975Z",
+    "application_url": "https://www.soquesto.de/soquesto/jobs/",
+    "status": "active",
+    "requirements": [
+      "Formazione in design della moda o equivalente",
+      "Prime esperienze con strumenti di intelligenza artificiale",
+      "Patente B"
+    ],
+    "first_seen": "2026-12-11T01:22:52.975Z",
+    "title_it": "Stilista junior",
+    "city_it": "Warendorf",
+    "country_it": "Germania",
+    "contract_it": "Contratto di lavoro, durata non specificata",
+    "experience_it": "Posizione junior, nessun minimo di anni indicato",
+    "languages_it": [
+      "Buona padronanza dell’inglese scritto e parlato"
+    ]
+  },
+  {
     "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
     "title": "Assistant Print Designer, 12 Month FTC",
     "employer": "River Island",
@@ -23,6 +56,48 @@
     "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
     "experience_it": "Precedente esperienza come assistente designer o equivalente; nessun minimo di anni indicato nella fonte secondaria, requisiti da confermare.",
     "languages_it": null
+  },
+  {
+    "id": "gucci-R174050",
+    "title": "W&M Fur & Leather Junior Designer",
+    "employer": "Gucci",
+    "city": "Milano",
+    "country": "Italia",
+    "category": "design",
+    "contract": "Fixed term, full time",
+    "experience": "1–3 years",
+    "languages": [
+      "Italian fluent",
+      "English fluent"
+    ],
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Adobe InDesign",
+      "Procreate"
+    ],
+    "published_at": "2026-11-18",
+    "verified_at": "2026-12-11T00:18:22.701Z",
+    "application_url": "https://www.kering.com/en/talent/job-offers/europe/gucci-wm-fur-leather-junior-designer-fixed-term/",
+    "status": "active",
+    "salary": "EUR 32000 gross/year",
+    "requirements": [
+      "Laurea o qualifica equivalente in design della moda",
+      "Disegno e illustrazione, conoscenza della costruzione dei capi",
+      "Tecniche di pellicce e pelle preferenziali",
+      "Procreate preferenziale"
+    ],
+    "first_seen": "2026-12-11T00:18:22.701Z",
+    "title_it": "Stilista junior pellicce e pelletteria – donna e uomo",
+    "city_it": "Milano",
+    "country_it": "Italia",
+    "contract_it": "Tempo determinato, tempo pieno",
+    "experience_it": "Da 1 a 3 anni",
+    "languages_it": [
+      "Italiano fluente",
+      "Inglese fluente"
+    ],
+    "salary_it": "32.000 € lordi annui"
   },
   {
     "id": "country-road-1001570",
