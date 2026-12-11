@@ -1,5 +1,93 @@
 [
   {
+    "id": "hm-744000150771071",
+    "title": "Junior Fashion Designer - Women's Jersey (Temp Contract)",
+    "employer": "H&M",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "CLO 3D preferenziale"
+    ],
+    "application_url": "https://career.hm.com/job/a68a08ad-b940-47a6-adaa-218ba038d256/",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in design moda/tessile o esperienza equivalente",
+      "Schede tecniche e conoscenza materiali",
+      "CV e portfolio in inglese"
+    ],
+    "first_seen": "2026-12-11T08:26:31.857Z",
+    "title_it": "Stilista junior – collezioni donna in jersey",
+    "city_it": "Stoccolma",
+    "country_it": "Svezia",
+    "contract_it": "Tempo pieno, temporaneo",
+    "experience_it": "1–2 anni come designer junior o assistente",
+    "languages_it": [
+      "Inglese fluente; svedese non richiesto"
+    ],
+    "verification_note": "Pagina ufficiale consultata e collegamento candidatura raggiunto; modulo richiede JavaScript. Identificativo ATS attuale 744000155705699, conservato ID storico per deduplicazione.",
+    "checked_at": "2026-12-11T08:26:31.857Z",
+    "public_code": "SE-003",
+    "brand_website": "https://www.hm.com/"
+  },
+  {
+    "id": "acne-400078",
+    "title": "Graphic Design Assistant",
+    "employer": "Acne Studios",
+    "category": "design",
+    "software": [
+      "Adobe InDesign",
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "published_at": "2026-12-03",
+    "application_url": "https://emp.jobylon.com/applications/jobs/400078/create/",
+    "status": "unverified",
+    "requirements": [
+      "Formazione in graphic design",
+      "Grafica di prodotto, illustrazione e file di produzione"
+    ],
+    "first_seen": "2026-12-11T08:26:31.857Z",
+    "title_it": "Assistente designer grafico",
+    "city_it": "Stoccolma",
+    "country_it": "Svezia",
+    "contract_it": "Tempo determinato da aprile a dicembre 2027",
+    "experience_it": "6–12 mesi in ruolo analogo, preferibilmente moda o lusso",
+    "languages_it": [
+      "Inglese fluente"
+    ],
+    "verification_note": "Descrizione da fonti secondarie e pagina ATS indicizzata; modulo non verificato direttamente.",
+    "checked_at": "2026-12-11T08:26:31.857Z",
+    "public_code": "SE-002",
+    "brand_website": "https://www.acnestudios.com/"
+  },
+  {
+    "id": "mulberry-cebe5fba",
+    "title": "Junior Leather Goods Designer",
+    "employer": "Mulberry",
+    "category": "design",
+    "software": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe InDesign"
+    ],
+    "application_url": "https://jobs.lever.co/mulberry/cebe5fba-8ebc-4756-b170-ac0cc0693948",
+    "status": "unverified",
+    "requirements": [
+      "Disegno a mano e rappresentazione grafica",
+      "Costruzione borse e accessori",
+      "Schede tecniche"
+    ],
+    "first_seen": "2026-12-11T08:26:31.857Z",
+    "title_it": "Designer junior pelletteria e accessori",
+    "city_it": "Londra",
+    "country_it": "Regno Unito",
+    "contract_it": "Tempo indeterminato, tempo pieno, ibrido",
+    "experience_it": "Nessun minimo di anni indicato nella fonte secondaria",
+    "verification_note": "Presente nell’elenco ufficiale Lever; dettaglio non accessibile. Descrizione secondaria The Lab indica scadenza 3 gennaio 2027, non confermata dall'azienda. Diritto al lavoro da verificare.",
+    "checked_at": "2026-12-11T08:26:31.857Z",
+    "public_code": "GB-004"
+  },
+  {
     "id": "cortana-12318749",
     "title": "Diseñador/a Junior – Calzado y Accesorios",
     "employer": "Cortana",
