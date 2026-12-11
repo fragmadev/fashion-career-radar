@@ -1,5 +1,64 @@
 [
   {
+    "id": "centric-23732",
+    "title": "Assistant, Graphic Artist",
+    "employer": "Centric Brands",
+    "city": "New York",
+    "country": "United States",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "application_url": "https://careers-centricbrands.icims.com/jobs/23732/assistant,-graphic-artist/job?mobile=true&needsRedirect=false",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in grafica, illustrazione, belle arti o disciplina affine",
+      "Disegno e illustrazione originali",
+      "Conoscenza dei processi di stampa e dei limiti dei tessuti",
+      "Separazione colori e preparazione file per produzione",
+      "Pointcarré e PLM preferenziali"
+    ],
+    "first_seen": "2026-12-11T02:34:38.105Z",
+    "title_it": "Assistente designer grafico – stampe abbigliamento bambino",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno (fonte universitaria)",
+    "experience_it": "Da 1 a 2 anni di esperienza nella grafica e nelle stampe per abbigliamento",
+    "salary_it": "60.000–65.000 $ lordi annui",
+    "verification_note": "Descrizione aziendale completa consultata; procedura di candidatura richiede cookie e non è stata testata. Livello linguistico non specificato.",
+    "checked_at": "2026-12-11T02:34:38.105Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Centric Brands Holding LLC (entità storica, datore effettivo da confermare)",
+      "requirement_it": "Non accertati; sponsorship attuale non indicata nella descrizione consultata.",
+      "uscis_it": "Portale governativo non accessibile durante il controllo.",
+      "lca_it": "Fonti secondarie: LCA certificata per Associate Designer a New York nel 2021 (I-200-21158-376134); precedente Associate Technical Designer certificato nel 2026 (I-200-26020-573431).",
+      "note_it": "Dati governativi originali non accessibili; precedenti non equivalgono a visto concesso o sponsorship attuale.",
+      "checked_at": "2026-12-11T02:34:38.105Z",
+      "sources": [
+        {
+          "label": "USCIS – dati H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        },
+        {
+          "label": "Ellis – fonte secondaria",
+          "url": "https://www.ellis.com/visa-sponsors/centric-brands-holding-llc/h1b"
+        },
+        {
+          "label": "PermTracker – fonte secondaria",
+          "url": "https://permtracker.app/perm-employers/centric-brands-holding-llc"
+        }
+      ]
+    },
+    "public_code": "US-009",
+    "brand_website": "https://www.centricbrands.com/"
+  },
+  {
     "id": "ragno-junior-stile",
     "title": "Addetto/a ufficio stile",
     "employer": "Ragno",
@@ -343,7 +402,7 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
-    "checked_at": "2026-12-11T01:59:58.845Z",
+    "checked_at": "2026-12-11T02:34:38.105Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Premier Brands Group Holdings (entità legale non confermata)",
@@ -379,7 +438,7 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
-    "checked_at": "2026-12-11T01:59:58.845Z",
+    "checked_at": "2026-12-11T02:34:38.105Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Reflex Performance Resources, Inc. (entità da confermare)",
@@ -434,7 +493,7 @@
     "experience_it": "Prima esperienza in studio creativo preferenziale",
     "salary_it": "30.000–32.000 € annui",
     "verification_note": "Descrizione disponibile su fonte secondaria; candidatura originale non confermata. Requisito linguistico non esplicitato.",
-    "checked_at": "2026-12-11T01:47:59.233Z",
+    "checked_at": "2026-12-11T02:34:38.105Z",
     "public_code": "FR-001",
     "brand_website": "https://www.apc.fr/"
   },
@@ -461,7 +520,7 @@
     ],
     "salary_it": "25.000–30.000 € annui",
     "verification_note": "Annuncio ufficiale consultato con pulsante di candidatura; procedura finale non testata.",
-    "checked_at": "2026-12-11T01:47:59.233Z",
+    "checked_at": "2026-12-11T02:34:38.105Z",
     "public_code": "IT-003",
     "brand_website": "https://www.manpower.it/"
   },
@@ -510,7 +569,7 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Profilo a inizio carriera; nessun minimo indicato",
     "verification_note": "Annuncio disponibile sul portale NYU; candidatura tramite portale o email non testata. Diritto al lavoro negli USA da verificare.",
-    "checked_at": "2026-12-11T01:47:59.233Z",
+    "checked_at": "2026-12-11T02:34:38.105Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Lisa International, Inc.",
