@@ -1,5 +1,103 @@
 [
   {
+    "id": "apc-217JFQW",
+    "title": "Assistant studio",
+    "employer": "A.P.C.",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "published_at": "2026-12-07",
+    "application_url": "https://symbiose-emploi.com/offres/cdi-assistant-studio-h-f-217jfqw",
+    "status": "unverified",
+    "requirements": [
+      "Formazione superiore in moda o design",
+      "Organizzazione delle prove abiti e supporto al piano collezioni",
+      "Ottima padronanza della suite Adobe"
+    ],
+    "first_seen": "2026-12-11T01:47:59.233Z",
+    "title_it": "Assistente studio creativo",
+    "city_it": "Parigi",
+    "country_it": "Francia",
+    "contract_it": "Tempo indeterminato",
+    "experience_it": "Prima esperienza in studio creativo preferenziale",
+    "salary_it": "30.000–32.000 € annui",
+    "verification_note": "Descrizione disponibile su fonte secondaria; candidatura originale non confermata. Requisito linguistico non esplicitato.",
+    "checked_at": "2026-12-11T01:47:59.233Z"
+  },
+  {
+    "id": "manpower-1073461",
+    "title": "Assistente Ufficio Stile - Tessuti",
+    "employer": "Manpower",
+    "category": "design",
+    "published_at": "2026-12-10",
+    "deadline": "2027-01-31",
+    "application_url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/artigianato/assistente-ufficio-stile-tessuti/1073461",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in design della moda o tessile"
+    ],
+    "first_seen": "2026-12-11T01:47:59.233Z",
+    "title_it": "Assistente ufficio stile – tessuti",
+    "city_it": "Giano dell’Umbria (PG)",
+    "country_it": "Italia",
+    "contract_it": "Tempo indeterminato, tempo pieno, in presenza",
+    "experience_it": "Nessun minimo di anni indicato",
+    "languages_it": [
+      "Inglese intermedio-avanzato"
+    ],
+    "salary_it": "25.000–30.000 € annui",
+    "verification_note": "Annuncio ufficiale consultato con pulsante di candidatura; procedura finale non testata.",
+    "checked_at": "2026-12-11T01:47:59.233Z"
+  },
+  {
+    "id": "bridal-campania",
+    "title": "Assistente Stilista (Bridal Personal Design)",
+    "employer": "Maison sposa non identificata",
+    "category": "design",
+    "application_url": "https://it.jobsora.com/lavoro-assistente-stilista-italia",
+    "status": "unverified",
+    "requirements": [
+      "Supporto all’atelier e all’ufficio stile"
+    ],
+    "first_seen": "2026-12-11T01:47:59.233Z",
+    "title_it": "Assistente stilista alta moda sposa",
+    "city_it": "Casagiove (Campania)",
+    "country_it": "Italia",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non accertata",
+    "verification_note": "Link a risultati di ricerca; azienda anonima, fonte originale e attualità non confermate. La pagina aperta mostra una copia datata maggio 2026.",
+    "checked_at": "2026-12-11T01:47:59.233Z"
+  },
+  {
+    "id": "lisa-international-nyu",
+    "title": "Assistant Fashion Designer",
+    "employer": "Lisa International",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "published_at": "2026-08-31",
+    "deadline": "2026-12-30",
+    "application_url": "https://wasserman.nyu.edu/jobs/lisa-international-inc-assistant-fashion-designer/",
+    "status": "unverified",
+    "requirements": [
+      "Disegni tecnici digitali dei capi",
+      "Esempi di elaborati grafici con il CV",
+      "Capacità comunicative, organizzazione e rispetto delle scadenze"
+    ],
+    "first_seen": "2026-12-11T01:47:59.233Z",
+    "title_it": "Assistente stilista – abbigliamento e accessori donna",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Profilo a inizio carriera; nessun minimo indicato",
+    "verification_note": "Annuncio disponibile sul portale NYU; candidatura tramite portale o email non testata. Diritto al lavoro negli USA da verificare.",
+    "checked_at": "2026-12-11T01:47:59.233Z"
+  },
+  {
     "id": "soquesto-junior-modedesigner",
     "title": "Junior Modedesigner*in (m/w/x)",
     "employer": "Soquesto",
