@@ -1,5 +1,76 @@
 [
   {
+    "id": "studio-anneloes-junior-designer",
+    "title": "Junior Designer",
+    "employer": "Studio Anneloes",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "category": "design",
+    "contract": "32–40 hours per week; duration unspecified",
+    "experience": "0–3 years relevant womenswear experience",
+    "languages": [
+      "Good Dutch and English spoken and written"
+    ],
+    "software": [
+      "Adobe Illustrator"
+    ],
+    "verified_at": "2026-12-11T01:37:33.254Z",
+    "application_url": "https://www.studioanneloes.nl/vacature-junior-designer/",
+    "status": "active",
+    "requirements": [
+      "Preparazione di livello universitario professionale, preferibilmente in moda o tessile",
+      "Conoscenza di base di tessuti, materiali e produzione di abbigliamento",
+      "Photoshop, Trello o sistemi di gestione collezioni preferenziali",
+      "Disponibilità a recarsi in sede ad Amsterdam"
+    ],
+    "first_seen": "2026-12-11T01:37:33.254Z",
+    "title_it": "Stilista junior – collezioni donna",
+    "city_it": "Amsterdam",
+    "country_it": "Paesi Bassi",
+    "contract_it": "32–40 ore settimanali; durata non specificata",
+    "experience_it": "Da 0 a 3 anni di esperienza pertinente nella moda femminile",
+    "languages_it": [
+      "Buona conoscenza dell’olandese e dell’inglese, scritti e parlati"
+    ]
+  },
+  {
+    "id": "united-essentials-2051036",
+    "title": "Junior Designer – Fashion, Accessoires & Home Textiles",
+    "employer": "United Essentials",
+    "city": "Aalsmeer",
+    "country": "Netherlands",
+    "category": "design",
+    "contract": "32 or 38 hours per week; duration unspecified",
+    "experience": "Beginning of design career",
+    "languages": [
+      "Fluent Dutch and English"
+    ],
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "published_at": "2026-11-23",
+    "verified_at": "2026-12-11T01:37:33.254Z",
+    "application_url": "https://fashionunited.nl/modevacatures/junior-designer-fashion-accessoires-and-home-textiles-aalsmeer-bij-hoofddorp-amstelveen-amsterdam-2051036/solliciteer",
+    "status": "active",
+    "salary": "Applicable statutory minimum to EUR 2700 gross based on 38 hours/week",
+    "requirements": [
+      "Diploma o laurea professionale in design della moda o grafica",
+      "Affinità con moda maschile e per ragazzi preferenziale",
+      "CV, motivazione e portfolio"
+    ],
+    "first_seen": "2026-12-11T01:37:33.254Z",
+    "title_it": "Designer junior – moda, accessori e tessili per la casa",
+    "city_it": "Aalsmeer",
+    "country_it": "Paesi Bassi",
+    "contract_it": "32 o 38 ore settimanali; durata non specificata",
+    "experience_it": "Profilo a inizio carriera",
+    "languages_it": [
+      "Olandese e inglese fluenti, scritti e parlati"
+    ],
+    "salary_it": "Dal minimo salariale applicabile fino a 2.700 € lordi, su base di 38 ore settimanali"
+  },
+  {
     "id": "soquesto-junior-modedesigner",
     "title": "Junior Modedesigner*in (m/w/x)",
     "employer": "Soquesto",
@@ -17,6 +88,10 @@
     "verified_at": "2026-12-11T01:22:52.975Z",
     "application_url": "https://www.soquesto.de/soquesto/jobs/",
     "status": "active",
+    "requirements": [
+      "Formazione nel design della moda",
+      "Patente B"
+    ],
     "first_seen": "2026-12-11T01:22:52.975Z",
     "title_it": "Stilista junior",
     "city_it": "Warendorf",
@@ -25,10 +100,6 @@
     "experience_it": "Posizione junior, nessun minimo di anni indicato",
     "languages_it": [
       "Buona padronanza dell’inglese scritto e parlato"
-    ],
-    "requirements": [
-      "Formazione nel design della moda",
-      "Patente B"
     ]
   },
   {
@@ -172,16 +243,16 @@
     "verified_at": "2026-12-11T00:18:22.701Z",
     "application_url": "https://careers.pageuppeople.com/433/fb/en/job/1001570/junior-designer-country-road-womenswear",
     "status": "active",
+    "requirements": [
+      "Diploma o laurea pertinente",
+      "Esperienza con fornitori e sviluppo commerciale delle collezioni"
+    ],
     "first_seen": "2026-12-11T00:15:18Z",
     "title_it": "Stilista junior – collezioni donna",
     "city_it": "Melbourne",
     "country_it": "Australia",
     "contract_it": "Tempo pieno",
     "experience_it": "Precedente esperienza junior nel design o equivalente; nessun minimo di anni indicato.",
-    "languages_it": null,
-    "requirements": [
-      "Diploma o laurea pertinente",
-      "Esperienza con fornitori e sviluppo commerciale delle collezioni"
-    ]
+    "languages_it": null
   }
 ]
