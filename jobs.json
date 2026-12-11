@@ -1,5 +1,102 @@
 [
   {
+    "id": "ash-12411975",
+    "title": "Ufficio Stile",
+    "employer": "ASH",
+    "category": "design",
+    "application_url": "https://it.fashionjobs.com/lavoro/ash/Ufficio-stile,12411975.html",
+    "status": "unverified",
+    "requirements": [
+      "Coordinamento delle attività creative",
+      "Gestione moodboard, piani di collezione, cartelle colori e materiali",
+      "Impaginazione e preparazione delle presentazioni"
+    ],
+    "first_seen": "2026-12-11T01:59:58.845Z",
+    "title_it": "Assistente ufficio stile",
+    "city_it": "Firenze",
+    "country_it": "Italia",
+    "contract_it": "Tempo determinato, tempo pieno",
+    "experience_it": "Meno di 2 anni",
+    "verification_note": "Annuncio aziendale aggiornato il 3 dicembre; pulsante di risposta presente, procedura finale non testata. Lingue non specificate.",
+    "checked_at": "2026-12-11T01:59:58.845Z"
+  },
+  {
+    "id": "zippy-12396290",
+    "title": "Fashion Designer (Substituição de Licença de Maternidade)",
+    "employer": "Zippy",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "application_url": "https://pt.fashionjobs.com/trabalho/zippy/Zippy-fashion-designer-maia,12396290.html",
+    "status": "unverified",
+    "requirements": [
+      "Formazione in design della moda o affine",
+      "Conoscenza materiali e costruzione dei capi",
+      "Ricerca tendenze, stampe e sviluppo collezioni"
+    ],
+    "first_seen": "2026-12-11T01:59:58.845Z",
+    "title_it": "Stilista moda bambino – sostituzione maternità",
+    "city_it": "Maia",
+    "country_it": "Portogallo",
+    "contract_it": "Tempo pieno, sostituzione maternità",
+    "experience_it": "Minimo 1 anno; esperienza nella moda bambino preferenziale",
+    "languages_it": [
+      "Padronanza dell’inglese (livello non specificato)"
+    ],
+    "verification_note": "Annuncio aziendale aggiornato il 27 novembre, pulsante candidatura presente; invio finale non testato.",
+    "checked_at": "2026-12-11T01:59:58.845Z"
+  },
+  {
+    "id": "lucky-brand-400253",
+    "title": "Assistant Designer, Lucky Brand Women’s",
+    "employer": "Lucky Brand",
+    "category": "design",
+    "published_at": "2026-12-08",
+    "application_url": "https://stylecareers.com/index.php?action=advanced_search&industry=Apparel&job_function=Design+-+Fashion+%2F+Product&job_location_filter=United+States%7C%7CNew+York%7C%7CNew+York&job_type_filter=Apparel&page=search&region=NY+Metro&region_filter=NY+Metro&req_experience_filter=Entry+Level&sort=salary",
+    "status": "unverified",
+    "first_seen": "2026-12-11T01:59:58.845Z",
+    "title_it": "Assistente stilista moda donna",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
+    "verification_note": "Presente nell’elenco StyleCareers consultato; pagina di dettaglio non accessibile, requisiti e candidatura da confermare. Link all’elenco.",
+    "checked_at": "2026-12-11T01:59:58.845Z"
+  },
+  {
+    "id": "premier-397721",
+    "title": "Color & Print Assistant, Woman's Wholesale Apparel",
+    "employer": "Premier Brands Group Holdings",
+    "category": "design",
+    "published_at": "2026-11-18",
+    "application_url": "https://stylecareers.com/index.php?action=advanced_search&industry=Apparel&job_function%5B%5D=&job_location_filter=United+States%7C%7CNew+York%7C%7CNew+York&job_type_filter=Apparel&mult_industries%5B%5D=&page=search&region=&req_experience_filter=Entry+Level&sort=salary&start=50",
+    "status": "unverified",
+    "first_seen": "2026-12-11T01:59:58.845Z",
+    "title_it": "Assistente colori e stampe – moda donna",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
+    "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
+    "checked_at": "2026-12-11T01:59:58.845Z"
+  },
+  {
+    "id": "reflex-399421",
+    "title": "Assistant Fashion Designer - Athleisure",
+    "employer": "Reflex Performance Resources",
+    "category": "design",
+    "published_at": "2026-12-01",
+    "application_url": "https://stylecareers.com/index.php?action=advanced_search&industry=Apparel&job_function=Design+-+Fashion+%2F+Product&job_location_filter=United+States%7C%7CNew+York%7C%7CNew+York&job_type_filter=Apparel&page=search&region=NY+Metro&region_filter=NY+Metro&req_experience_filter=Entry+Level&sort=salary",
+    "status": "unverified",
+    "first_seen": "2026-12-11T01:59:58.845Z",
+    "title_it": "Assistente stilista abbigliamento sportivo",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
+    "verification_note": "Presente nell’elenco StyleCareers; dettaglio non accessibile. Link all’elenco, requisiti e candidatura da verificare.",
+    "checked_at": "2026-12-11T01:59:58.845Z"
+  },
+  {
     "id": "apc-217JFQW",
     "title": "Assistant studio",
     "employer": "A.P.C.",
