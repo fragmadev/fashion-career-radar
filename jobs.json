@@ -44,5 +44,23 @@
     "application_url": "https://www.kering.com/en/talent/job-offers/europe/gucci-wm-fur-leather-junior-designer-fixed-term/",
     "status": "active",
     "salary": "EUR 32000 gross/year"
+  },
+  {
+    "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
+    "title": "Assistant Print Designer, 12 Month FTC",
+    "employer": "River Island",
+    "city": "London",
+    "country": "United Kingdom",
+    "category": "design",
+    "contract": "Fixed term, 12 months; hybrid",
+    "experience": "Previous assistant designer or equivalent (reported by matching third-party listing; no minimum years specified)",
+    "languages": null,
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "verified_at": "2026-12-11T00:44:43.339Z",
+    "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
+    "status": "active"
   }
 ]
