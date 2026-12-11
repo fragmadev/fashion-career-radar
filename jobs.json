@@ -1,5 +1,87 @@
 [
   {
+    "id": "winston-400216",
+    "title": "Assistant Designer – Ladies Apparel",
+    "employer": "Winston Resources – cliente riservato",
+    "category": "design",
+    "application_url": "https://stylecareers.com/job/assistant-designer-ndash-ladies-apparel-new-york-new-york-400216",
+    "status": "unverified",
+    "requirements": [
+      "Supporto sviluppo prodotto, colori e campionari"
+    ],
+    "first_seen": "2026-12-11T10:12:59.078Z",
+    "title_it": "Assistente stilista moda donna",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "Ruolo assistente; presente nelle ricerche entry-level del portale, minimo effettivo non accertato",
+    "verification_note": "Estratto indicizzato StyleCareers; dettaglio non accessibile, possibile duplicazione con annuncio 400141. Candidatura e requisiti completi da confermare.",
+    "checked_at": "2026-12-11T10:12:59.078Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Cliente non identificato",
+      "requirement_it": "Non accertato",
+      "uscis_it": "Fonte governativa non accessibile",
+      "lca_it": "Fonte governativa non accessibile",
+      "note_it": "Nessuna attribuzione al recruiter al posto del datore finale.",
+      "checked_at": "2026-12-11T10:12:59.078Z",
+      "sources": [
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    },
+    "public_code": "US-011"
+  },
+  {
+    "id": "jreamco-400197",
+    "title": "Assistant Denim Designer",
+    "employer": "JREAMco LLC",
+    "category": "design",
+    "application_url": "https://fashion.thecreativeloft.com/fashion/jobs/assistant-denim-designer-3",
+    "status": "unverified",
+    "requirements": [
+      "Disegno, schede tecniche e linesheet",
+      "Presenza in ufficio; annuncio richiede di vivere già a Los Angeles e disponibilità al tragitto"
+    ],
+    "first_seen": "2026-12-11T10:12:59.078Z",
+    "title_it": "Assistente stilista denim",
+    "city_it": "Beverly Hills, California",
+    "country_it": "Stati Uniti",
+    "experience_it": "Esperienza in design abbigliamento, minimo non indicato",
+    "salary_it": "65.000 USD annui",
+    "verification_note": "Descrizione completa su CreativeLoft; candidatura con registrazione. Requisito di residenza locale da chiarire; StyleCareers non accessibile.",
+    "checked_at": "2026-12-11T10:12:59.078Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "JREAMco LLC (come indicato nell'annuncio)",
+      "requirement_it": "Residenza a Los Angeles richiesta; autorizzazione non indicata",
+      "uscis_it": "Fonte governativa non accessibile",
+      "lca_it": "Fonte governativa non accessibile; nessuna LCA verificata",
+      "note_it": "Fonte secondaria PERM Tracker riporta pratica PERM P-100-25034-662295 del 2025 per Production Designer; non equivale a LCA H-1B né prova sponsorship attuale.",
+      "checked_at": "2026-12-11T10:12:59.078Z",
+      "sources": [
+        {
+          "label": "PERM Tracker (secondaria)",
+          "url": "https://permtracker.app/perm-employers/jreamco-llc"
+        },
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    },
+    "public_code": "US-012"
+  },
+  {
     "id": "vistiendo-bebes-4494691213",
     "title": "Diseñador y patronista de moda infantil",
     "employer": "Vistiendo Bebés S.L. – Juliana",
@@ -714,8 +796,8 @@
     "country_it": "Italia",
     "contract_it": "Tempo determinato, tempo pieno",
     "experience_it": "Meno di 2 anni",
-    "verification_note": "Annuncio aziendale aggiornato il 3 dicembre; pulsante di risposta presente, procedura finale non testata. Lingue non specificate.",
-    "checked_at": "2026-12-11T01:59:58.845Z",
+    "verification_note": "Descrizione completa FashionJobs, aggiornata 3 dicembre, pulsante Rispondi online presente; invio finale non verificato.",
+    "checked_at": "2026-12-11T10:12:59.078Z",
     "public_code": "IT-004",
     "brand_website": "https://www.ash.com/"
   },
@@ -1011,7 +1093,7 @@
     ],
     "verified_at": "2026-12-11T01:22:52.975Z",
     "application_url": "https://www.soquesto.de/soquesto/jobs/",
-    "status": "active",
+    "status": "unverified",
     "requirements": [
       "Formazione in design della moda o equivalente",
       "Prime esperienze con strumenti di intelligenza artificiale",
@@ -1026,6 +1108,8 @@
     "languages_it": [
       "Buona padronanza dell’inglese scritto e parlato"
     ],
+    "verification_note": "Pagina ufficiale presenta ruolo junior ed email per candidature, ma contiene anche testo che dichiara assenza di ricerca attiva; disponibilità effettiva da confermare.",
+    "checked_at": "2026-12-11T10:12:59.078Z",
     "public_code": "DE-001",
     "brand_website": "https://www.soquesto.de/"
   },
@@ -1043,7 +1127,7 @@
       "Adobe Illustrator",
       "Adobe Photoshop"
     ],
-    "verified_at": "2026-12-11T00:44:43.339Z",
+    "verified_at": "2026-12-11T10:12:59.078Z",
     "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
     "status": "active",
     "first_seen": "2026-12-11T00:44:43.339Z",
