@@ -17,7 +17,19 @@
     "verified_at": "2026-12-11T01:22:52.975Z",
     "application_url": "https://www.soquesto.de/soquesto/jobs/",
     "status": "active",
-    "first_seen": "2026-12-11T01:22:52.975Z"
+    "first_seen": "2026-12-11T01:22:52.975Z",
+    "title_it": "Stilista junior",
+    "city_it": "Warendorf",
+    "country_it": "Germania",
+    "contract_it": "Contratto di lavoro, durata non specificata",
+    "experience_it": "Posizione junior, nessun minimo di anni indicato",
+    "languages_it": [
+      "Buona padronanza dell’inglese scritto e parlato"
+    ],
+    "requirements": [
+      "Formazione nel design della moda",
+      "Patente B"
+    ]
   },
   {
     "id": "jumbo-factorial-329364",
@@ -38,7 +50,15 @@
     "verified_at": "2026-12-11T01:22:52.975Z",
     "application_url": "https://jumboplay.factorial.es/embed/job_posting/disenador-a-grafico-y-textil-junior-329364",
     "status": "active",
-    "first_seen": "2026-12-11T01:22:52.975Z"
+    "first_seen": "2026-12-11T01:22:52.975Z",
+    "title_it": "Designer grafico e tessile junior",
+    "city_it": "Barcellona",
+    "country_it": "Spagna",
+    "contract_it": "Tempo indeterminato, tempo pieno, lavoro ibrido",
+    "experience_it": "Esperienza nel design grafico e tessile; nessun minimo di anni indicato",
+    "languages_it": [
+      "Inglese B2 o superiore"
+    ]
   },
   {
     "id": "soquesto-product-assistant",
@@ -60,7 +80,16 @@
     "verified_at": "2026-12-11T01:22:52.975Z",
     "application_url": "https://www.soquesto.de/soquesto/jobs/",
     "status": "active",
-    "first_seen": "2026-12-11T01:22:52.975Z"
+    "first_seen": "2026-12-11T01:22:52.975Z",
+    "title_it": "Assistente gestione prodotto e acquisti moda – settore tessile",
+    "city_it": "Warendorf",
+    "country_it": "Germania",
+    "contract_it": "Contratto di lavoro, durata non specificata",
+    "experience_it": "Aperto esplicitamente a chi inizia la carriera",
+    "languages_it": [
+      "Ottima conoscenza del tedesco",
+      "Ottima conoscenza dell’inglese"
+    ]
   },
   {
     "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
@@ -79,7 +108,13 @@
     "verified_at": "2026-12-11T00:44:43.339Z",
     "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
     "status": "active",
-    "first_seen": "2026-12-11T00:44:43.339Z"
+    "first_seen": "2026-12-11T00:44:43.339Z",
+    "title_it": "Assistente designer di stampe – contratto di 12 mesi",
+    "city_it": "Londra",
+    "country_it": "Regno Unito",
+    "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
+    "experience_it": "Precedente esperienza come assistente designer o equivalente; nessun minimo di anni indicato nella fonte secondaria, requisiti da confermare.",
+    "languages_it": null
   },
   {
     "id": "gucci-R174050",
@@ -105,7 +140,17 @@
     "application_url": "https://www.kering.com/en/talent/job-offers/europe/gucci-wm-fur-leather-junior-designer-fixed-term/",
     "status": "active",
     "salary": "EUR 32000 gross/year",
-    "first_seen": "2026-12-11T00:18:22.701Z"
+    "first_seen": "2026-12-11T00:18:22.701Z",
+    "title_it": "Stilista junior pellicce e pelletteria – donna e uomo",
+    "city_it": "Milano",
+    "country_it": "Italia",
+    "contract_it": "Tempo determinato, tempo pieno",
+    "experience_it": "Da 1 a 3 anni",
+    "languages_it": [
+      "Italiano fluente",
+      "Inglese fluente"
+    ],
+    "salary_it": "32.000 € lordi annui"
   },
   {
     "id": "country-road-1001570",
@@ -127,6 +172,16 @@
     "verified_at": "2026-12-11T00:18:22.701Z",
     "application_url": "https://careers.pageuppeople.com/433/fb/en/job/1001570/junior-designer-country-road-womenswear",
     "status": "active",
-    "first_seen": "2026-12-11T00:15:18Z"
+    "first_seen": "2026-12-11T00:15:18Z",
+    "title_it": "Stilista junior – collezioni donna",
+    "city_it": "Melbourne",
+    "country_it": "Australia",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Precedente esperienza junior nel design o equivalente; nessun minimo di anni indicato.",
+    "languages_it": null,
+    "requirements": [
+      "Diploma o laurea pertinente",
+      "Esperienza con fornitori e sviluppo commerciale delle collezioni"
+    ]
   }
 ]
