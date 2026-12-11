@@ -31,31 +31,6 @@
     "public_code": "IT-011"
   },
   {
-    "id": "randstad-CX595826",
-    "title": "Addetti ufficio stile",
-    "employer": "Randstad – azienda tessile e sartoriale",
-    "category": "product",
-    "published_at": "2026-11-16",
-    "deadline": "2027-01-16",
-    "application_url": "https://www.randstad.it/offerte-lavoro/addetti-ufficio-stile-fmnb_lugo_5a549f96-81a7-42a7-bc0a-fea91d0eca7f/",
-    "status": "unverified",
-    "requirements": [
-      "Patente B e mezzo proprio indispensabili",
-      "Supporto campionari, tessuti e accessori",
-      "Coordinamento specifiche tecniche, clienti e fornitori"
-    ],
-    "first_seen": "2026-12-11T10:41:26.090Z",
-    "title_it": "Addetto ufficio stile",
-    "city_it": "Lugo (RA)",
-    "country_it": "Italia",
-    "contract_it": "Tempo determinato, part-time",
-    "experience_it": "Non richiesta; esperienza moda preferenziale",
-    "salary_it": "20.000–22.000 € annui indicati; rapporto al part-time da chiarire",
-    "verification_note": "Pagina originale Randstad, rif. CX595826, candidatura indicata; invio finale non testato. Ruolo di supporto operativo, patente e automobile da valutare.",
-    "checked_at": "2026-12-11T10:41:26.090Z",
-    "public_code": "IT-012"
-  },
-  {
     "id": "winston-400216",
     "title": "Assistant Designer – Ladies Apparel",
     "employer": "Winston Resources – cliente riservato",
@@ -1087,81 +1062,6 @@
       ]
     },
     "public_code": "US-001"
-  },
-  {
-    "id": "soquesto-junior-modedesigner",
-    "title": "Junior Modedesigner*in (m/w/x)",
-    "employer": "Soquesto",
-    "city": "Warendorf",
-    "country": "Germany",
-    "category": "design",
-    "contract": "Employment; duration unspecified",
-    "experience": "No minimum years stated; junior role",
-    "languages": [
-      "English proficient written and spoken"
-    ],
-    "software": [
-      "Adobe Illustrator"
-    ],
-    "verified_at": "2026-12-11T01:22:52.975Z",
-    "application_url": "https://www.soquesto.de/soquesto/jobs/",
-    "status": "unverified",
-    "requirements": [
-      "Formazione in design della moda o equivalente",
-      "Prime esperienze con strumenti di intelligenza artificiale",
-      "Patente B"
-    ],
-    "first_seen": "2026-12-11T01:22:52.975Z",
-    "title_it": "Stilista junior",
-    "city_it": "Warendorf",
-    "country_it": "Germania",
-    "contract_it": "Contratto di lavoro, durata non specificata",
-    "experience_it": "Posizione junior, nessun minimo di anni indicato",
-    "languages_it": [
-      "Buona padronanza dell’inglese scritto e parlato"
-    ],
-    "verification_note": "Pagina ufficiale presenta ruolo junior ed email per candidature, ma contiene anche testo che dichiara assenza di ricerca attiva; disponibilità effettiva da confermare.",
-    "checked_at": "2026-12-11T10:12:59.078Z",
-    "public_code": "DE-001",
-    "brand_website": "https://www.soquesto.de/"
-  },
-  {
-    "id": "jumbo-factorial-329364",
-    "title": "Diseñador/a Gráfico y Textil Junior",
-    "employer": "Jumbo Group",
-    "city": "Barcelona",
-    "country": "Spain",
-    "category": "design",
-    "contract": "Permanent, full time, hybrid",
-    "experience": "Textile and graphic design experience; no minimum years specified",
-    "languages": [
-      "English B2 or higher"
-    ],
-    "software": [
-      "Adobe Illustrator",
-      "Adobe Photoshop",
-      "Canva / Adobe Firefly o strumenti AI"
-    ],
-    "verified_at": "2026-12-11T01:22:52.975Z",
-    "application_url": "https://jumboplay.factorial.es/embed/job_posting/disenador-a-grafico-y-textil-junior-329364",
-    "status": "unverified",
-    "requirements": [
-      "Stampe e pattern per abbigliamento e accessori bebé",
-      "Sviluppo collezioni e ricerca tendenze",
-      "Fotografia prodotto preferenziale"
-    ],
-    "first_seen": "2026-12-11T01:22:52.975Z",
-    "title_it": "Designer grafico e tessile junior",
-    "city_it": "Barcellona",
-    "country_it": "Spagna",
-    "contract_it": "Tempo indeterminato, tempo pieno, ibrido",
-    "experience_it": "Esperienza in design grafico e tessile, nessun minimo di anni indicato",
-    "languages_it": [
-      "Inglese B2 o superiore obbligatorio; spagnolo non esplicitato"
-    ],
-    "verification_note": "Pagina ATS originale e destinazione candidatura raggiunte; invio non testato. Inglese B2 obbligatorio, livello da valutare. Recuperata in base alla politica linguistica v1.6.",
-    "checked_at": "2026-12-11T10:41:26.090Z",
-    "public_code": "ES-003"
   },
   {
     "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
