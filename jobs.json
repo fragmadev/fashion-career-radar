@@ -1,5 +1,28 @@
 [
   {
+    "id": "vistiendo-bebes-4494691213",
+    "title": "Diseñador y patronista de moda infantil",
+    "employer": "Vistiendo Bebés S.L. – Juliana",
+    "category": "design",
+    "application_url": "https://es.linkedin.com/jobs/view/dise%C3%B1ador-y-patronista-de-moda-infantil-at-vistiendo-bebes-s-l-4494691213",
+    "status": "unverified",
+    "requirements": [
+      "Formazione in design moda o modellistica",
+      "Software di design e modellistica digitale",
+      "Sviluppo collezioni, cartamodelli, schede tecniche e fitting",
+      "CV e portfolio"
+    ],
+    "first_seen": "2026-12-11T09:51:14.639Z",
+    "title_it": "Designer e modellista moda bambino",
+    "city_it": "Ayora (Valencia)",
+    "country_it": "Spagna",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Esperienza in design e modellistica bambino richiesta; nessun minimo di anni specificato",
+    "verification_note": "Descrizione integrale LinkedIn, candidatura via email carlos@vistiendobebes.com. Esperienza specifica bambino e modellistica richiesta, requisiti linguistici non indicati. Disponibilità e compatibilità effettiva da confermare.",
+    "checked_at": "2026-12-11T09:51:14.639Z",
+    "public_code": "ES-002"
+  },
+  {
     "id": "confidencial-4494567003",
     "title": "Junior Collection Development Assistant",
     "employer": "Azienda riservata",
@@ -882,20 +905,21 @@
     "application_url": "https://www.manpower.it/it/annuncio-lavoro/luxury-fashion/artigianato/assistente-ufficio-stile-tessuti/1073461",
     "status": "unverified",
     "requirements": [
-      "Laurea in design della moda o tessile"
+      "Laurea in fashion design, design tessile o moda",
+      "Ricerca e selezione materiali tessili"
     ],
     "first_seen": "2026-12-11T01:47:59.233Z",
     "title_it": "Assistente ufficio stile – tessuti",
     "city_it": "Giano dell’Umbria (PG)",
     "country_it": "Italia",
-    "contract_it": "Tempo indeterminato, tempo pieno, in presenza",
+    "contract_it": "Tempo indeterminato, tempo pieno",
     "experience_it": "Nessun minimo di anni indicato",
     "languages_it": [
       "Inglese intermedio-avanzato"
     ],
-    "salary_it": "25.000–30.000 € annui",
-    "verification_note": "Annuncio ufficiale consultato con pulsante di candidatura; procedura finale non testata.",
-    "checked_at": "2026-12-11T02:34:38.105Z",
+    "salary_it": "25.000–30.000 € RAL",
+    "verification_note": "Pagina originale Manpower consultata: pulsante candidatura presente, scadenza 31 gennaio 2027. Percorso finale di invio non verificato.",
+    "checked_at": "2026-12-11T09:51:14.639Z",
     "public_code": "IT-003",
     "brand_website": "https://www.manpower.it/"
   },
