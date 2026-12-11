@@ -1,5 +1,101 @@
 [
   {
+    "id": "confidencial-4494567003",
+    "title": "Junior Collection Development Assistant",
+    "employer": "Azienda riservata",
+    "category": "product",
+    "software": [
+      "Microsoft Excel",
+      "Word",
+      "PowerPoint"
+    ],
+    "application_url": "https://it.linkedin.com/jobs/view/junior-collection-development-assistant-at-confidencial-4494567003",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in sviluppo prodotto, moda o affine",
+      "Conoscenza tessuti e costruzione capi",
+      "Campioni, prototipi e fitting"
+    ],
+    "first_seen": "2026-12-11T09:30:54.386Z",
+    "title_it": "Assistente sviluppo collezioni junior",
+    "city_it": "Milano",
+    "country_it": "Italia",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Esperienza precedente in ruolo junior preferenziale",
+    "languages_it": [
+      "Inglese fluente"
+    ],
+    "verification_note": "Descrizione integrale e pulsante candidatura visibili su LinkedIn; datore finale e procedura di invio non confermati. Inglese fluente richiesto.",
+    "checked_at": "2026-12-11T09:30:54.386Z",
+    "public_code": "IT-009"
+  },
+  {
+    "id": "modaresearch-S304",
+    "title": "Shoes Product Development Assistant",
+    "employer": "Moda Research – cliente riservato",
+    "category": "product",
+    "application_url": "https://www.modaresearch.it/candidati/ricerche/",
+    "status": "unverified",
+    "first_seen": "2026-12-11T09:30:54.386Z",
+    "title_it": "Assistente sviluppo prodotto calzature",
+    "city_it": "Provincia di Venezia",
+    "country_it": "Italia",
+    "experience_it": "Ruolo assistente; anni richiesti non specificati",
+    "verification_note": "Selezione S304 nell'elenco attivo aggiornato all'11 dicembre 2026; link all'elenco, requisiti e candidatura specifica da confermare.",
+    "checked_at": "2026-12-11T09:30:54.386Z",
+    "public_code": "IT-010"
+  },
+  {
+    "id": "workshop-la-assistant-191",
+    "title": "Assistant Designer",
+    "employer": "The Workshop LA – cliente riservato",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "published_at": "2026-12-03",
+    "application_url": "https://fashion.thecreativeloft.com/fashion/jobs/assistant-designer-191",
+    "status": "unverified",
+    "requirements": [
+      "Disegno tecnico CAD",
+      "Sviluppo collezioni, materiali, campionari e fitting",
+      "Laurea pertinente preferenziale"
+    ],
+    "first_seen": "2026-12-11T09:30:54.386Z",
+    "title_it": "Assistente stilista abbigliamento",
+    "city_it": "Los Angeles",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno, in presenza",
+    "experience_it": "1–3 anni",
+    "verification_note": "Descrizione integrale su CreativeLoft, registrazione richiesta; ATS del recruiter mostra zero posizioni, disponibilità attuale non confermata.",
+    "checked_at": "2026-12-11T09:30:54.386Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Cliente private label non identificato",
+      "requirement_it": "Non indicati nella descrizione consultata",
+      "uscis_it": "Portale non accessibile; datore non identificato",
+      "lca_it": "Pagina DOL accessibile; nessuna attribuzione possibile senza ragione sociale",
+      "note_it": "Nessun precedente attribuito al recruiter al posto del datore finale.",
+      "checked_at": "2026-12-11T09:30:54.386Z",
+      "sources": [
+        {
+          "label": "USCIS H-1B",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        },
+        {
+          "label": "Recruiter",
+          "url": "https://jobs.theworkshop.la/"
+        }
+      ]
+    },
+    "public_code": "US-010"
+  },
+  {
     "id": "self-portrait-4497278747",
     "title": "Design Assistant – Print & Embroidery",
     "employer": "Self-Portrait",
