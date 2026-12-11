@@ -1,0 +1,48 @@
+[
+  {
+    "id": "country-road-1001570",
+    "title": "Junior Designer - Country Road (Womenswear)",
+    "employer": "Country Road",
+    "city": "Melbourne",
+    "country": "Australia",
+    "category": "design",
+    "contract": "Full-time",
+    "experience": "Previous junior design experience or equivalent; no minimum years specified",
+    "languages": null,
+    "software": [
+      "Adobe CAD",
+      "Excel"
+    ],
+    "published_at": "2026-07-13",
+    "deadline": "2026-12-11",
+    "deadline_timezone": "Australia/Melbourne",
+    "verified_at": "2026-12-11T00:18:22.701Z",
+    "application_url": "https://careers.pageuppeople.com/433/fb/en/job/1001570/junior-designer-country-road-womenswear",
+    "status": "active"
+  },
+  {
+    "id": "gucci-R174050",
+    "title": "W&M Fur & Leather Junior Designer",
+    "employer": "Gucci",
+    "city": "Milano",
+    "country": "Italia",
+    "category": "design",
+    "contract": "Fixed term, full time",
+    "experience": "1–3 years",
+    "languages": [
+      "Italian fluent",
+      "English fluent"
+    ],
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Adobe InDesign",
+      "Procreate"
+    ],
+    "published_at": "2026-11-18",
+    "verified_at": "2026-12-11T00:18:22.701Z",
+    "application_url": "https://www.kering.com/en/talent/job-offers/europe/gucci-wm-fur-leather-junior-designer-fixed-term/",
+    "status": "active",
+    "salary": "EUR 32000 gross/year"
+  }
+]
