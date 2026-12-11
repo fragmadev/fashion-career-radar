@@ -9,3 +9,5 @@
 .brand-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.brand-name{display:block;font-size:21px;font-weight:800;letter-spacing:.015em;color:#222923}.brand-link{display:inline-block;font-size:13px;margin-top:5px;text-underline-offset:3px}.job-code{display:inline-block;background:#f0f2ee;color:#315d48;border:1px solid #d5ddd5;border-radius:6px;padding:5px 9px;font:600 13px ui-monospace,monospace;white-space:nowrap}
 
 header p{margin:4px 0}header p:last-child{font-size:14px}
+
+.job-tags{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.job-new{display:inline-block;background:#315d48;color:#fff;border-radius:6px;padding:6px 9px;font-size:12px;font-weight:800;letter-spacing:.06em;line-height:1.2;white-space:nowrap}
