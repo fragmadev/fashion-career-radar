@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "river-island-ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
+    "title": "Assistant Print Designer, 12 Month FTC",
+    "employer": "River Island",
+    "city": "London",
+    "country": "United Kingdom",
+    "category": "design",
+    "contract": "Fixed term, 12 months; hybrid",
+    "experience": "Relevant design studies or relevant design work experience; no minimum years specified",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "languages": null,
+    "verified_at": "2026-12-15T13:01:17Z",
+    "first_seen": "2026-12-11T00:44:43.339Z",
+    "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
+    "status": "active",
+    "title_it": "Assistente designer di stampe – contratto di 12 mesi",
+    "city_it": "Londra",
+    "country_it": "Regno Unito",
+    "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
+    "experience_it": "Studi pertinenti oppure esperienza nel design; nessun minimo di anni indicato.",
+    "languages_it": null,
+    "public_code": "GB-001",
+    "brand_website": "https://www.riverisland.com/",
+    "requirements": [
+      "Portfolio di design richiesto",
+      "Competenze intermedie in Illustrator e Photoshop",
+      "Competenze nello sviluppo prodotto",
+      "Autorizzazione al lavoro e sponsorizzazione nel Regno Unito non specificate"
+    ]
+  }
+]
