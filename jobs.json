@@ -1140,5 +1140,54 @@
     "public_code": "IT-001",
     "brand_website": "https://www.gucci.com/",
     "verification_note": "Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata."
+  },
+  {
+    "id": "perry-4728296006",
+    "title": "Assistant Color & Textile CAD Designer",
+    "employer": "Perry Ellis International",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
+    "status": "unverified",
+    "first_seen": "2026-12-11T00:18:22.701Z",
+    "checked_at": "2026-12-11T00:18:22.701Z",
+    "verified_at": "2026-12-11T00:18:22.701Z",
+    "public_code": "US-013",
+    "title_it": "Assistente designer tessile e colore CAD",
+    "city_it": "Miami",
+    "country_it": "Stati Uniti",
+    "experience_it": "Entry-level; aperto anche a neolaureati",
+    "published_at": "2026-11-12",
+    "requirements": [
+      "Laurea in design tessile, moda o disciplina affine",
+      "Test Farnsworth-Munsell 100 Hue richiesto",
+      "Disponibilità a imparare NedGraphics"
+    ],
+    "verification_note": "16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": "Perry Ellis International, Inc. (entità indicata nell’annuncio; contratto da confermare)",
+      "requirement_it": "Non esplicitato nella descrizione consultata",
+      "uscis_it": "Dati governativi originali non verificati",
+      "lca_it": "Fonte secondaria Ellis riporta cinque LCA certificate nel 2026 per altre mansioni; nessuna verifica governativa diretta",
+      "note_it": "La storia LCA non garantisce sponsorizzazione per questa posizione.",
+      "sources": [
+        {
+          "label": "Ellis – fonte secondaria",
+          "url": "https://www.ellis.com/visa-sponsors/perry-ellis-international-inc/h1b"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        },
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        }
+      ]
+    }
   }
 ]
