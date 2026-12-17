@@ -1226,5 +1226,91 @@
       "lca_it": "Non verificato",
       "note_it": "Assistenza al trasferimento non equivale a sponsorizzazione."
     }
+  },
+  {
+    "id": "urbn-30804",
+    "title": "Temporary Assistant Print Designer",
+    "employer": "Free People",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "application_url": "https://homeoffice-na-urbn.icims.com/jobs/30804/free-people-temporary-assistant-print-designer/job?in_iframe=1",
+    "status": "unverified",
+    "requirements": [
+      "Preparazione stampe e ripetizioni per produzione",
+      "NedGraphics preferenziale",
+      "Microsoft Office o Google Suite"
+    ],
+    "first_seen": null,
+    "title_it": "Assistente designer stampe – temporaneo",
+    "city_it": "Philadelphia",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno, temporaneo, in presenza",
+    "experience_it": "1–3+ anni fortemente preferenziali; formulazione del requisito da confermare",
+    "verification_note": "17/12/2026: descrizione aziendale indicizzata consultata; disponibilità effettiva, modulo finale e sponsorizzazione del visto non confermati.",
+    "checked_at": "2026-12-11T00:18:22.701Z",
+    "public_code": "US-015",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "requirement_it": "Non accertato",
+      "uscis_it": "Non verificato",
+      "lca_it": "Non verificato",
+      "note_it": "Sponsorizzazione e possibilità di trasferimento da confermare.",
+      "sources": [
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "urbn-28117",
+    "title": "Assistant Designer - Tees & Sweatshirts",
+    "employer": "Free People",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "application_url": "https://talent.urbn.com/jobs/28117?lang=en-us",
+    "status": "unverified",
+    "requirements": [
+      "Conoscenza costruzione capi in maglia",
+      "Disegno tecnico e sviluppo campioni",
+      "Laurea pertinente e PLM preferenziali"
+    ],
+    "first_seen": null,
+    "title_it": "Assistente stilista – T-shirt e felpe",
+    "city_it": "Philadelphia",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "1–2 anni preferenziali",
+    "verification_note": "17/12/2026: descrizione aziendale indicizzata consultata; disponibilità effettiva, modulo finale e sponsorizzazione del visto non confermati.",
+    "checked_at": "2026-12-17T02:03:09Z",
+    "public_code": "US-016",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "requirement_it": "Non accertato",
+      "uscis_it": "Non verificato",
+      "lca_it": "Non verificato",
+      "note_it": "Sponsorizzazione e possibilità di trasferimento da confermare.",
+      "sources": [
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
   }
 ]
