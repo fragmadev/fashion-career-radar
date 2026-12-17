@@ -1312,5 +1312,54 @@
         }
       ]
     }
+  },
+  {
+    "id": "urbn-31537",
+    "public_code": "US-017",
+    "title": "Free People Assistant Designer - Denim",
+    "employer": "Free People",
+    "city": "Philadelphia",
+    "country": "United States",
+    "category": "design",
+    "contract": "Full-time",
+    "experience": "1–3 years preferred",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Procreate (preferenziale)"
+    ],
+    "application_url": "https://homeoffice-na-urbn.icims.com/jobs/31537/free-people-assistant-designer---denim/job?in_iframe=1",
+    "status": "unverified",
+    "first_seen": null,
+    "title_it": "Assistente stilista denim",
+    "city_it": "Philadelphia",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno, in presenza",
+    "experience_it": "1–3 anni preferenziali",
+    "requirements": [
+      "Laurea pertinente preferenziale",
+      "Disegno tecnico e schede tecniche",
+      "Competenze di base in cucito, drappeggio e costruzione capi"
+    ],
+    "verification_note": "17/12/2026: descrizione ATS aziendale indicizzata, non confermata la disponibilità del modulo finale. Sponsorizzazione del visto e requisiti di autorizzazione al lavoro da accertare.",
+    "checked_at": "2026-12-17T13:59:22Z",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "legal_employer": null,
+      "requirement_it": "Non accertato",
+      "uscis_it": "Non verificato",
+      "lca_it": "Non verificato",
+      "note_it": "Sponsorizzazione non confermata.",
+      "sources": [
+        {
+          "label": "USCIS",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ]
+    }
   }
 ]
