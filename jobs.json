@@ -38,14 +38,15 @@
     "application_url": "https://stylecareers.com/job/assistant-designer-ndash-ladies-apparel-new-york-new-york-400216",
     "status": "unverified",
     "requirements": [
-      "Supporto sviluppo prodotto, colori e campionari"
+      "Supporto sviluppo prodotto, colori e campionari",
+      "Esperienza con BeProduct PLM e gestione campionari e colori"
     ],
     "first_seen": "2026-12-11T10:12:59.078Z",
     "title_it": "Assistente stilista moda donna",
     "city_it": "New York",
     "country_it": "Stati Uniti",
     "experience_it": "Ruolo assistente; presente nelle ricerche entry-level del portale, minimo effettivo non accertato",
-    "verification_note": "Estratto indicizzato StyleCareers; dettaglio non accessibile, possibile duplicazione con annuncio 400141. Candidatura e requisiti completi da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "verification_note": "17/12/2026: descrizione originale del recruiter indicizzata, ruolo entry-level, RAL 55.000–65.000 USD, esperienza BeProduct PLM richiesta. Le inserzioni 400216 e 400141 sono distinte nell'elenco; duplicazione non dimostrata. Datore finale, visto e modulo finale non confermati.",
     "checked_at": "2026-12-11T10:12:59.078Z",
     "work_authorization": {
       "sponsorship": "unknown",
@@ -66,7 +67,8 @@
         }
       ]
     },
-    "public_code": "US-011"
+    "public_code": "US-011",
+    "salary_it": "55.000–65.000 USD annui"
   },
   {
     "id": "vistiendo-bebes-4494691213",
