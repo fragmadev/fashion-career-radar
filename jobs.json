@@ -1189,5 +1189,42 @@
         }
       ]
     }
+  },
+  {
+    "id": "urbn-27487",
+    "public_code": "US-014",
+    "title": "Assistant Print Designer",
+    "employer": "Free People",
+    "city": "Philadelphia",
+    "country": "United States",
+    "category": "design",
+    "contract": "Regular full-time",
+    "experience": "1–2 years preferred",
+    "software": [
+      "Adobe Photoshop",
+      "Adobe Illustrator"
+    ],
+    "application_url": "https://homeoffice-na-urbn.icims.com/jobs/27487/free-people-assistant-print-designer/job?in_iframe=1",
+    "status": "unverified",
+    "first_seen": null,
+    "checked_at": "2026-12-11T00:18:22.701Z",
+    "title_it": "Assistente designer stampe tessili",
+    "city_it": "Philadelphia",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "1–2 anni preferenziali",
+    "requirements": [
+      "Sviluppo tecnico di stampe e rapporti tessili",
+      "Presenza in sede 4–5 giorni alla settimana; assistenza al trasferimento prevista",
+      "Photoshop e Illustrator richiesti; NedGraphics preferenziale"
+    ],
+    "verification_note": "17/12/2026: descrizione ATS ufficiale indicizzata oggi; modulo finale e disponibilità effettiva non confermati. Sponsorizzazione del visto e requisiti linguistici non accertati. Data storica conservata.",
+    "work_authorization": {
+      "sponsorship": "unknown",
+      "requirement_it": "Non accertato",
+      "uscis_it": "Non verificato",
+      "lca_it": "Non verificato",
+      "note_it": "Assistenza al trasferimento non equivale a sponsorizzazione."
+    }
   }
 ]
