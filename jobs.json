@@ -1,5 +1,63 @@
 [
   {
+    "employer": "OVS",
+    "city": "Mestre",
+    "country": "Italy",
+    "city_it": "Mestre",
+    "country_it": "Italia",
+    "category": "design",
+    "contract_it": "Tempo pieno; durata non indicata",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "status": "unverified",
+    "first_seen": "2026-12-18T07:48:00Z",
+    "checked_at": "2026-12-18T17:58:11Z",
+    "verification_note": "18/12/2026: descrizione aziendale reperita; modulo finale di candidatura non verificato. Requisiti linguistici non specificati.",
+    "languages_it": null,
+    "id": "ovs-9174",
+    "title": "Style Specialist - Womanswear",
+    "title_it": "Specialista ufficio stile – moda donna",
+    "experience_it": "Esperienza analoga richiesta; minimo di anni non indicato",
+    "salary_it": "30.000–35.000 € RAL",
+    "requirements": [
+      "Conoscenza dei tessuti",
+      "Ricerca tendenze e sviluppo schede tecniche"
+    ],
+    "application_url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=9174-style-specialist-womanswear-mestre&language=en",
+    "public_code": "IT-013"
+  },
+  {
+    "employer": "OVS",
+    "city": "Mestre",
+    "country": "Italy",
+    "city_it": "Mestre",
+    "country_it": "Italia",
+    "category": "design",
+    "contract_it": "Tempo pieno; durata non indicata",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop"
+    ],
+    "status": "unverified",
+    "first_seen": "2026-12-18T07:48:00Z",
+    "checked_at": "2026-12-18T17:58:11Z",
+    "verification_note": "18/12/2026: descrizione aziendale indicizzata; disponibilità attuale e modulo finale non confermati. Requisiti linguistici non specificati.",
+    "languages_it": null,
+    "id": "ovs-8834",
+    "title": "Fashion Design - Ambito Grafico",
+    "title_it": "Fashion designer – ambito grafico",
+    "experience_it": "Minimo di anni non indicato",
+    "salary_it": "25.000–28.000 € RAL",
+    "requirements": [
+      "Formazione in design industriale o moda",
+      "Creazione di stampe, ricami e decorazioni"
+    ],
+    "application_url": "https://careers-ovsgroup.ovs.it/job/view-job.php?id=8834-fashion-design-ambito-grafico-mestre&language=en",
+    "public_code": "IT-014"
+  },
+  {
     "id": "manpower-1061562",
     "title": "Assistente Ufficio Stile e Grafica",
     "employer": "Manpower – azienda gioielleria",
