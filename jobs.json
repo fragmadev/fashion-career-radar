@@ -1,5 +1,154 @@
 [
   {
+    "id": "h-m-group-744000165977619",
+    "title": "Junior Product Developer to H&M - Open Application",
+    "employer": "H&M Group",
+    "city": "Stockholm",
+    "category": "product",
+    "contract": "Contract",
+    "published_at": "2026-12-08",
+    "verified_at": "2026-12-19T00:21:46Z",
+    "application_url": "https://jobs.smartrecruiters.com/HMGroup/744000165977619-junior-product-developer-to-h-m-open-application?oga=true",
+    "status": "active",
+    "requirements": [
+      "Esperienza in sviluppo prodotto, buying o retail moda",
+      "Formazione rilevante in moda, buying o sviluppo prodotto",
+      "Mentalità commerciale e orientamento alla crescita del business",
+      "Capacità organizzative e gestione di più attività in parallelo",
+      "Approccio collaborativo e comunicativo in contesti cross-funzionali",
+      "Curiosità e voglia di apprendere e svilupparsi",
+      "Supporto al processo di sviluppo prodotto dall'idea al prodotto finale",
+      "Gestione campioni, follow-up prodotto e preparazione delle collezioni"
+    ],
+    "first_seen": "2026-12-19T00:21:46Z",
+    "title_it": "Sviluppatore di prodotto junior – H&M (candidatura spontanea)",
+    "city_it": "Stoccolma",
+    "country_it": "Svezia",
+    "contract_it": "Tempo determinato",
+    "experience_it": "Esperienza in sviluppo prodotto, buying o retail moda; nessun numero minimo di anni indicato",
+    "languages_it": [
+      "Inglese: CV in inglese richiesto; livello CEFR non indicato"
+    ],
+    "checked_at": "2026-12-19T00:21:46Z",
+    "public_code": "SE-004",
+    "brand_website": "https://hmgroup.com/"
+  },
+  {
+    "id": "perry-ellis-internationa-4734767006",
+    "title": "Assistant Designer - Cubavera",
+    "employer": "Perry Ellis International",
+    "city": "Miami",
+    "category": "design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "PLM",
+      "Ned Graphics"
+    ],
+    "published_at": "2026-12-14",
+    "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4734767006",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in Design o equivalente",
+      "Conoscenza di Adobe Photoshop e Illustrator",
+      "Capacità di creare schizzi tecnici in Illustrator",
+      "Aggiornamento di schizzi e specifiche di prodotto",
+      "Supporto ai fitting tecnici e alle approvazioni tessuti",
+      "Monitoraggio di lab-dips, knit-downs e strike offs",
+      "Competenze organizzative, comunicative e multitasking",
+      "Creatività e senso del colore"
+    ],
+    "first_seen": "2026-12-19T00:21:28Z",
+    "title_it": "Assistente designer – Cubavera",
+    "city_it": "Miami",
+    "country_it": "Stati Uniti",
+    "experience_it": "Non indicata",
+    "languages_it": [
+      "Nessuna lingua obbligatoria indicata"
+    ],
+    "verification_note": "19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-19T00:21:28Z",
+    "work_authorization": {
+      "checked_at": "2026-12-19T00:21:28Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Perry Ellis International (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-019",
+    "brand_website": "https://www.perryellis.com/"
+  },
+  {
+    "id": "veronica-beard-4459969009",
+    "title": "Assistant Designer, Cut & Sew Knitwear",
+    "employer": "Veronica Beard",
+    "city": "New York",
+    "category": "design",
+    "experience": "1-2 years' experience in design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Procreate",
+      "PLM"
+    ],
+    "published_at": "2026-10-20",
+    "application_url": "https://veronicabeard.com/pages/careers?gh_jid=4459969009",
+    "status": "unverified",
+    "requirements": [
+      "Laurea in fashion design o formazione correlata preferita",
+      "1-2 anni di esperienza nel design",
+      "Flats tecnici puliti in Illustrator o Procreate",
+      "Buone competenze Photoshop",
+      "Familiarità con tech pack, line sheet e note di fit",
+      "Conoscenza base di costruzione capi, tessuti e fit",
+      "Organizzazione e attenzione ai dettagli",
+      "Portfolio PDF preferito"
+    ],
+    "first_seen": "2026-12-19T00:21:06Z",
+    "title_it": "Assistente designer – maglieria cut & sew",
+    "city_it": "New York",
+    "country_it": "Stati Uniti",
+    "experience_it": "1-2 anni in design",
+    "languages_it": [
+      "Nessuna lingua obbligatoria indicata"
+    ],
+    "verification_note": "19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio (sede fuori UE/SEE).. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-19T00:21:06Z",
+    "work_authorization": {
+      "checked_at": "2026-12-19T00:21:06Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Veronica Beard (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-018",
+    "brand_website": "https://veronicabeard.com/"
+  },
+  {
     "employer": "OVS",
     "city": "Mestre",
     "country": "Italy",
