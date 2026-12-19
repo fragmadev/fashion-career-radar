@@ -254,7 +254,7 @@
     "country_it": "Stati Uniti",
     "experience_it": "Ruolo assistente; presente nelle ricerche entry-level del portale, minimo effettivo non accertato",
     "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 17/12/2026: descrizione originale del recruiter indicizzata, ruolo entry-level, RAL 55.000–65.000 USD, esperienza BeProduct PLM richiesta. Le inserzioni 400216 e 400141 sono distinte nell'elenco; duplicazione non dimostrata. Datore finale, visto e modulo finale non confermati.",
-    "checked_at": "2026-12-19T01:16:58Z",
+    "checked_at": "2026-12-19T07:47:22Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Cliente non identificato",
@@ -423,7 +423,7 @@
     "country_it": "Italia",
     "experience_it": "Minima esperienza preferenziale",
     "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Copia WorkMundi datata 9 dicembre; altra copia Jobijoba di novembre. Data originale, requisiti completi e candidatura aziendale non confermati. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-19T01:16:58Z",
+    "checked_at": "2026-12-19T07:47:22Z",
     "public_code": "IT-008"
   },
   {
@@ -483,36 +483,9 @@
       "Inglese fluente"
     ],
     "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Descrizione da fonti secondarie e pagina ATS indicizzata; modulo non verificato direttamente. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-19T01:16:58Z",
+    "checked_at": "2026-12-19T07:47:22Z",
     "public_code": "SE-002",
     "brand_website": "https://www.acnestudios.com/"
-  },
-  {
-    "id": "mulberry-cebe5fba",
-    "title": "Junior Leather Goods Designer",
-    "employer": "Mulberry",
-    "category": "design",
-    "software": [
-      "Adobe Photoshop",
-      "Adobe Illustrator",
-      "Adobe InDesign"
-    ],
-    "application_url": "https://jobs.lever.co/mulberry/cebe5fba-8ebc-4756-b170-ac0cc0693948",
-    "status": "unverified",
-    "requirements": [
-      "Disegno a mano e rappresentazione grafica",
-      "Costruzione borse e accessori",
-      "Schede tecniche"
-    ],
-    "first_seen": "2026-12-11T08:26:31.857Z",
-    "title_it": "Designer junior pelletteria e accessori",
-    "city_it": "Londra",
-    "country_it": "Regno Unito",
-    "contract_it": "Tempo indeterminato, tempo pieno, ibrido",
-    "experience_it": "Nessun minimo di anni indicato nella fonte secondaria",
-    "verification_note": "Presente nell’elenco ufficiale Lever; dettaglio non accessibile. Descrizione secondaria The Lab indica scadenza 3 gennaio 2027, non confermata dall'azienda. Diritto al lavoro da verificare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-11T08:26:31.857Z",
-    "public_code": "GB-004"
   },
   {
     "id": "cortana-12318749",
@@ -1197,7 +1170,7 @@
     ],
     "salary_it": "25.000–30.000 € RAL",
     "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: pagina originale Manpower con descrizione e pulsante candidatura presenti; scadenza 31/01/2027. Inglese intermedio-avanzato richiesto, livello CEFR non esplicitato: compatibilità da chiarire. Modulo finale non verificato.",
-    "checked_at": "2026-12-19T01:46:58Z",
+    "checked_at": "2026-12-19T07:47:22Z",
     "public_code": "IT-003",
     "brand_website": "https://www.manpower.it/"
   },
@@ -1303,7 +1276,7 @@
     "experience_it": "Studi pertinenti oppure esperienza nel design; nessun minimo di anni indicato.",
     "languages_it": null,
     "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Ultima verifica completa il 15/12/2026: ricontrollo in corso, annuncio mantenuto in attesa di conferma.",
-    "checked_at": "2026-12-19T01:16:58Z",
+    "checked_at": "2026-12-19T07:47:22Z",
     "public_code": "GB-001",
     "brand_website": "https://www.riverisland.com/"
   },
