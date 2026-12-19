@@ -619,8 +619,8 @@
     "country_it": "Italia",
     "contract_it": "Tempo pieno",
     "experience_it": "Esperienza nella mansione oppure formazione in moda e abbigliamento",
-    "verification_note": "15/12/2026: copia WorkMundi del 9 dicembre ancora indicizzata; fonte originale e candidatura non confermate. Timestamp storico conservato.",
-    "checked_at": "2026-12-11T02:13:30.687Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: copia WorkMundi del 9 dicembre ancora indicizzata; fonte originale e candidatura non confermate. Timestamp storico conservato.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "public_code": "IT-005",
     "brand_website": "https://www.adhr.it/"
   },
@@ -647,8 +647,8 @@
     "contract_it": "Tempo pieno, in presenza",
     "experience_it": "Almeno 1 anno di esperienza pertinente oppure esperienza formativa significativa",
     "salary_it": "60.000–65.000 $ annui",
-    "verification_note": "15 dicembre: ATS aziendale consultato, pulsante Apply presente; minimo un anno o esperienza formativa significativa. Modulo finale e sponsorship non verificati.",
-    "checked_at": "2026-12-15T16:00:29Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15 dicembre: ATS aziendale consultato, pulsante Apply presente; minimo un anno o esperienza formativa significativa. Modulo finale e sponsorship non verificati.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Haddad Brands (ragione sociale da confermare)",
@@ -693,8 +693,8 @@
     "contract_it": "Tempo pieno, in presenza",
     "experience_it": "Almeno 1 anno di esperienza pertinente oppure esperienza formativa significativa",
     "salary_it": "60.000–65.000 $ annui",
-    "verification_note": "15 dicembre: ATS aziendale consultato, pulsante Apply presente; minimo un anno o esperienza formativa significativa, formazione grafica o affine. Modulo finale e sponsorship non verificati.",
-    "checked_at": "2026-12-15T16:00:29Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15 dicembre: ATS aziendale consultato, pulsante Apply presente; minimo un anno o esperienza formativa significativa, formazione grafica o affine. Modulo finale e sponsorship non verificati.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Haddad Brands (ragione sociale da confermare)",
@@ -737,8 +737,8 @@
     "contract_it": "In presenza; durata non indicata",
     "experience_it": "Almeno 1 anno come assistente designer tecnico",
     "salary_it": "60.000–65.000 $ annui",
-    "verification_note": "15 dicembre: ATS aziendale consultato, pulsante Apply presente; richiesto un anno specifico come assistente designer tecnico, compatibilità da accertare. Modulo finale e sponsorship non verificati.",
-    "checked_at": "2026-12-15T16:00:29Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15 dicembre: ATS aziendale consultato, pulsante Apply presente; richiesto un anno specifico come assistente designer tecnico, compatibilità da accertare. Modulo finale e sponsorship non verificati.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Haddad Brands (ragione sociale da confermare)",
@@ -891,8 +891,8 @@
     "city_it": "New York",
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
-    "verification_note": "15/12/2026: titolo esatto Assistant Designer, Lucky Brand Women’s presente nell’elenco StyleCareers, pubblicato 08/12. Dettaglio individuale, requisiti e sponsorship non verificati.",
-    "checked_at": "2026-12-11T01:59:58.845Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: titolo esatto Assistant Designer, Lucky Brand Women’s presente nell’elenco StyleCareers, pubblicato 08/12. Dettaglio individuale, requisiti e sponsorship non verificati.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Lucky Brand (entità legale non confermata)",
@@ -1068,8 +1068,8 @@
     "country_it": "Italia",
     "contract_it": "Tempo pieno",
     "experience_it": "Non accertata",
-    "verification_note": "15/12/2026: annuncio anonimo nuovamente indicizzato su Jobsora Campania, Casagiove, alta moda sposa. Identità del datore, data originale, requisiti completi e candidatura non confermati; possibile ripubblicazione di annuncio precedente.",
-    "checked_at": "2026-12-11T01:47:59.233Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: annuncio anonimo nuovamente indicizzato su Jobsora Campania, Casagiove, alta moda sposa. Identità del datore, data originale, requisiti completi e candidatura non confermati; possibile ripubblicazione di annuncio precedente.",
+    "checked_at": "2026-12-19T00:16:53Z",
     "public_code": "IT-002"
   },
   {
@@ -1132,29 +1132,31 @@
     "category": "design",
     "contract": "Fixed term, 12 months; hybrid",
     "experience": "Relevant design studies or relevant design work experience; no minimum years specified",
+    "languages": null,
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop"
     ],
-    "languages": null,
     "verified_at": "2026-12-15T13:01:17Z",
-    "first_seen": "2026-12-11T00:44:43.339Z",
     "application_url": "https://careers.riverisland.com/en/postings/ad34c6d6-9bf1-410e-a0b9-959d3b94e31c",
-    "status": "active",
+    "status": "unverified",
+    "requirements": [
+      "Portfolio di design richiesto",
+      "Competenze intermedie in Illustrator e Photoshop",
+      "Competenze nello sviluppo prodotto",
+      "Autorizzazione al lavoro e sponsorizzazione nel Regno Unito non specificate"
+    ],
+    "first_seen": "2026-12-11T00:44:43.339Z",
     "title_it": "Assistente designer di stampe – contratto di 12 mesi",
     "city_it": "Londra",
     "country_it": "Regno Unito",
     "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
     "experience_it": "Studi pertinenti oppure esperienza nel design; nessun minimo di anni indicato.",
     "languages_it": null,
+    "verification_note": "Ultima verifica completa il 15/12/2026: ricontrollo in corso, annuncio mantenuto in attesa di conferma.",
+    "checked_at": "2026-12-15T13:01:17Z",
     "public_code": "GB-001",
-    "brand_website": "https://www.riverisland.com/",
-    "requirements": [
-      "Portfolio di design richiesto",
-      "Competenze intermedie in Illustrator e Photoshop",
-      "Competenze nello sviluppo prodotto",
-      "Autorizzazione al lavoro e sponsorizzazione nel Regno Unito non specificate"
-    ]
+    "brand_website": "https://www.riverisland.com/"
   },
   {
     "id": "gucci-R174050",
@@ -1199,7 +1201,8 @@
     "salary_it": "32.000 € lordi annui",
     "public_code": "IT-001",
     "brand_website": "https://www.gucci.com/",
-    "verification_note": "17/12/2026: descrizione ufficiale Kering e collegamento ATS R174050 consultati; il portale ATS non mostra un modulo specifico verificabile. Inglese fluente richiesto; compatibilità linguistica non confermata. Disponibilità effettiva da confermare; verifica storica invariata."
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 17/12/2026: descrizione ufficiale Kering e collegamento ATS R174050 consultati; il portale ATS non mostra un modulo specifico verificabile. Inglese fluente richiesto; compatibilità linguistica non confermata. Disponibilità effettiva da confermare; verifica storica invariata.",
+    "checked_at": "2026-12-19T00:16:53Z"
   },
   {
     "id": "perry-4728296006",
@@ -1213,7 +1216,7 @@
     "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
     "status": "unverified",
     "first_seen": "2026-12-11T00:18:22.701Z",
-    "checked_at": "2026-12-11T00:18:22.701Z",
+    "checked_at": "2026-12-19T00:16:53Z",
     "verified_at": "2026-12-11T00:18:22.701Z",
     "public_code": "US-013",
     "title_it": "Assistente designer tessile e colore CAD",
@@ -1226,7 +1229,7 @@
       "Test Farnsworth-Munsell 100 Hue richiesto",
       "Disponibilità a imparare NedGraphics"
     ],
-    "verification_note": "16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Perry Ellis International, Inc. (entità indicata nell’annuncio; contratto da confermare)",
