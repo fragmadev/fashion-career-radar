@@ -253,8 +253,8 @@
     "city_it": "New York",
     "country_it": "Stati Uniti",
     "experience_it": "Ruolo assistente; presente nelle ricerche entry-level del portale, minimo effettivo non accertato",
-    "verification_note": "17/12/2026: descrizione originale del recruiter indicizzata, ruolo entry-level, RAL 55.000–65.000 USD, esperienza BeProduct PLM richiesta. Le inserzioni 400216 e 400141 sono distinte nell'elenco; duplicazione non dimostrata. Datore finale, visto e modulo finale non confermati.",
-    "checked_at": "2026-12-11T10:12:59.078Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 17/12/2026: descrizione originale del recruiter indicizzata, ruolo entry-level, RAL 55.000–65.000 USD, esperienza BeProduct PLM richiesta. Le inserzioni 400216 e 400141 sono distinte nell'elenco; duplicazione non dimostrata. Datore finale, visto e modulo finale non confermati.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Cliente non identificato",
@@ -422,8 +422,8 @@
     "city_it": "Carpi (MO)",
     "country_it": "Italia",
     "experience_it": "Minima esperienza preferenziale",
-    "verification_note": "Copia WorkMundi datata 9 dicembre; altra copia Jobijoba di novembre. Data originale, requisiti completi e candidatura aziendale non confermati. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-11T08:32:20.012Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Copia WorkMundi datata 9 dicembre; altra copia Jobijoba di novembre. Data originale, requisiti completi e candidatura aziendale non confermati. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "public_code": "IT-008"
   },
   {
@@ -451,8 +451,8 @@
     "languages_it": [
       "Inglese fluente; svedese non richiesto"
     ],
-    "verification_note": "Pagina ufficiale consultata e collegamento candidatura raggiunto; modulo richiede JavaScript. Identificativo ATS attuale 744000155705699, conservato ID storico per deduplicazione. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-11T08:26:31.857Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Pagina ufficiale consultata e collegamento candidatura raggiunto; modulo richiede JavaScript. Identificativo ATS attuale 744000155705699, conservato ID storico per deduplicazione. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "public_code": "SE-003",
     "brand_website": "https://www.hm.com/"
   },
@@ -482,8 +482,8 @@
     "languages_it": [
       "Inglese fluente"
     ],
-    "verification_note": "Descrizione da fonti secondarie e pagina ATS indicizzata; modulo non verificato direttamente. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-11T08:26:31.857Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Descrizione da fonti secondarie e pagina ATS indicizzata; modulo non verificato direttamente. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "public_code": "SE-002",
     "brand_website": "https://www.acnestudios.com/"
   },
@@ -671,8 +671,8 @@
     "title_it": "Designer junior",
     "country_it": "Belgio",
     "experience_it": "Profilo junior; requisiti completi non accertati",
-    "verification_note": "Presente nell'elenco Indeed del 10/12/2026; link all'elenco, sede precisa, lingue e mansioni da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-11T02:42:20.807Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Presente nell'elenco Indeed del 10/12/2026; link all'elenco, sede precisa, lingue e mansioni da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "public_code": "BE-001"
   },
   {
@@ -1302,8 +1302,8 @@
     "contract_it": "Tempo determinato di 12 mesi, lavoro ibrido",
     "experience_it": "Studi pertinenti oppure esperienza nel design; nessun minimo di anni indicato.",
     "languages_it": null,
-    "verification_note": "Ultima verifica completa il 15/12/2026: ricontrollo in corso, annuncio mantenuto in attesa di conferma.",
-    "checked_at": "2026-12-15T13:01:17Z",
+    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Ultima verifica completa il 15/12/2026: ricontrollo in corso, annuncio mantenuto in attesa di conferma.",
+    "checked_at": "2026-12-19T01:16:58Z",
     "public_code": "GB-001",
     "brand_website": "https://www.riverisland.com/"
   },
