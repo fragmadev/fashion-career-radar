@@ -1323,8 +1323,8 @@
     "salary_it": "32.000 € lordi annui",
     "public_code": "IT-001",
     "brand_website": "https://www.gucci.com/",
-    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 17/12/2026: descrizione ufficiale Kering e collegamento ATS R174050 consultati; il portale ATS non mostra un modulo specifico verificabile. Inglese fluente richiesto; compatibilità linguistica non confermata. Disponibilità effettiva da confermare; verifica storica invariata.",
-    "checked_at": "2026-12-19T18:18:02Z"
+    "verification_note": "20/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 17/12/2026: descrizione ufficiale Kering e collegamento ATS R174050 consultati; il portale ATS non mostra un modulo specifico verificabile. Inglese fluente richiesto; compatibilità linguistica non confermata. Disponibilità effettiva da confermare; verifica storica invariata.",
+    "checked_at": "2026-12-20T00:18:20Z"
   },
   {
     "id": "perry-4728296006",
@@ -1338,7 +1338,7 @@
     "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
     "status": "unverified",
     "first_seen": "2026-12-11T00:18:22.701Z",
-    "checked_at": "2026-12-19T18:18:02Z",
+    "checked_at": "2026-12-20T00:18:20Z",
     "verified_at": "2026-12-11T00:18:22.701Z",
     "public_code": "US-013",
     "title_it": "Assistente designer tessile e colore CAD",
@@ -1351,7 +1351,7 @@
       "Test Farnsworth-Munsell 100 Hue richiesto",
       "Disponibilità a imparare NedGraphics"
     ],
-    "verification_note": "19/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
+    "verification_note": "20/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Perry Ellis International, Inc. (entità indicata nell’annuncio; contratto da confermare)",
