@@ -7,7 +7,7 @@
     "category": "product",
     "contract": "Contract",
     "published_at": "2026-12-08",
-    "verified_at": "2026-12-20T17:46:33Z",
+    "verified_at": "2026-12-21T00:15:03Z",
     "application_url": "https://jobs.smartrecruiters.com/HMGroup/744000165977619-junior-product-developer-to-h-m-open-application?oga=true",
     "status": "active",
     "requirements": [
@@ -29,7 +29,7 @@
     "languages_it": [
       "Inglese: CV in inglese richiesto; livello CEFR non indicato"
     ],
-    "checked_at": "2026-12-20T17:46:33Z",
+    "checked_at": "2026-12-21T00:15:03Z",
     "public_code": "SE-004",
     "brand_website": "https://hmgroup.com/"
   },
@@ -526,8 +526,8 @@
     "languages_it": [
       "Inglese preferenziale; portoghese non esplicitato"
     ],
-    "verification_note": "20/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Pagina ATS aziendale consultata con pulsante candidatura; invio finale non testato. Seniority da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-20T17:44:38Z",
+    "verification_note": "21/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Pagina ATS aziendale consultata con pulsante candidatura; invio finale non testato. Seniority da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-21T00:15:03Z",
     "public_code": "PT-003"
   },
   {
@@ -575,33 +575,6 @@
     "public_code": "GB-003"
   },
   {
-    "id": "umana-46295390",
-    "title": "Assistente Ufficio Prodotto",
-    "employer": "Umana – azienda capispalla",
-    "category": "product",
-    "published_at": "2026-12-07",
-    "application_url": "https://it.euspert.com/offerte-lavoro/bergamo/assistente-ufficio-prodotto-46295390.html",
-    "status": "unverified",
-    "requirements": [
-      "Schede tecniche e DIBA",
-      "Lettura disegni tecnici",
-      "Supporto ufficio stile"
-    ],
-    "first_seen": "2026-12-11T02:42:20.807Z",
-    "title_it": "Assistente ufficio prodotto",
-    "city_it": "Milano (sede da confermare)",
-    "country_it": "Italia",
-    "contract_it": "Tempo pieno, inserimento diretto",
-    "experience_it": "Esperienza settore moda, nessun minimo indicato",
-    "languages_it": [
-      "Buona conoscenza inglese scritto"
-    ],
-    "salary_it": "28.000–35.000 € annui indicativi",
-    "verification_note": "19/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Fonte secondaria. Descrizione indica Milano, intestazione Romano di Lombardia. Sede e candidatura originale da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-19T20:18:08Z",
-    "public_code": "IT-007"
-  },
-  {
     "id": "leomil-junior-designer-be",
     "title": "Junior Designer",
     "employer": "Leomil",
@@ -612,8 +585,8 @@
     "title_it": "Designer junior",
     "country_it": "Belgio",
     "experience_it": "Profilo junior; requisiti completi non accertati",
-    "verification_note": "20/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Presente nell'elenco Indeed del 10/12/2026; link all'elenco, sede precisa, lingue e mansioni da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
-    "checked_at": "2026-12-20T17:44:38Z",
+    "verification_note": "21/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). Presente nell'elenco Indeed del 10/12/2026; link all'elenco, sede precisa, lingue e mansioni da confermare. Annuncio recuperato dal Radar precedente; disponibilità da ricontrollare. Ultima verifica invariata.",
+    "checked_at": "2026-12-21T00:15:03Z",
     "public_code": "BE-001"
   },
   {
