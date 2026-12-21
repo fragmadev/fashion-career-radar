@@ -66,8 +66,8 @@
     "languages_it": [
       "Nessuna lingua obbligatoria indicata"
     ],
-    "verification_note": "21/12/2026 (controllo automatico): annuncio presente nell'ATS ufficiale (Greenhouse). 19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-20T23:46:33Z",
+    "verification_note": "21/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-21T06:15:26Z",
     "work_authorization": {
       "checked_at": "2026-12-19T00:21:28Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -1279,7 +1279,7 @@
     "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
     "status": "unverified",
     "first_seen": "2026-12-11T00:18:22.701Z",
-    "checked_at": "2026-12-20T23:46:33Z",
+    "checked_at": "2026-12-21T06:15:26Z",
     "verified_at": "2026-12-11T00:18:22.701Z",
     "public_code": "US-013",
     "title_it": "Assistente designer tessile e colore CAD",
@@ -1292,7 +1292,7 @@
       "Test Farnsworth-Munsell 100 Hue richiesto",
       "Disponibilità a imparare NedGraphics"
     ],
-    "verification_note": "21/12/2026 (controllo automatico): annuncio presente nell'ATS ufficiale (Greenhouse). 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
+    "verification_note": "21/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Perry Ellis International, Inc. (entità indicata nell’annuncio; contratto da confermare)",
