@@ -1,5 +1,400 @@
 [
   {
+    "id": "gap-inc-assistant-designer-handbags-r223172",
+    "title": "Assistant Designer, Handbags",
+    "employer": "Gap Inc.",
+    "city": "NY 55 Thomas St",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "Microsoft Excel"
+    ],
+    "published_at": "2026-10-09",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Assistant-Designer--Handbags_R223172",
+    "status": "unverified",
+    "requirements": [
+      "Assistere nella progettazione della linea prodotto e preparare schizzi.",
+      "Ricercare trend globali, silhouette, tessuti e tecniche.",
+      "Sviluppare concept e presentarli a leadership e partner interni.",
+      "Collaborare con merchandising, produzione, technical design e sourcing.",
+      "Creare tech pack con produzione e technical design.",
+      "Partecipare a fit session e revisionare schizzi e pacchetti design.",
+      "Gestire attività amministrative e scadenze del processo design.",
+      "Conoscenza di Adobe Illustrator e Microsoft Excel."
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Assistente designer – borse",
+    "city_it": "NY 55 Thomas St",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli Stati Uniti.; Trasferimento negli USA da valutare solo dopo un'offerta confermata.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-025",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-assistant-designer-men-s-r218124",
+    "title": "Assistant Designer, Men's",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "CLO 3D",
+      "Miro",
+      "Microsoft Outlook"
+    ],
+    "published_at": "2026-09-11",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Designer--Men-s_R218124",
+    "status": "unverified",
+    "requirements": [
+      "Supportare il team Men’s Design nella coordinazione quotidiana del processo stagionale.",
+      "Mantenere aggiornate informazioni di design, tracker, bacheche e sistemi interni.",
+      "Supportare aggiornamenti di sketch, BOM e pacchetti design di base.",
+      "Preparare bacheche di presentazione e materiali per review e meeting.",
+      "Organizzare campioni, materiali, tessuti, trim e riferimenti stagionali.",
+      "Assistere nella preparazione di fitting e review di prodotto.",
+      "Condurre ricerche di mercato e competitive su prodotto e trend.",
+      "Conoscenza di base di design abbigliamento, costruzione capo, tessuti e sviluppo prodotto; Adobe Illustrator, Clo 3D, Miro e Outlook preferiti."
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Assistente designer – uomo",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio per un ruolo negli Stati Uniti.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-024",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-assistant-designer-print-r211613",
+    "title": "Assistant Designer, Print",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "experience": "1–3 years of relevant experience (internships or entry-level roles included) in print, textile, or graphic design",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Adobe Creative Suite",
+      "Miro"
+    ],
+    "published_at": "2026-05-06",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Designer--Print_R211613",
+    "status": "unverified",
+    "requirements": [
+      "1-3 anni di esperienza in print, textile o graphic design (stage/entry level inclusi)",
+      "Forte sensibilità creativa per print, pattern e grafica abbigliamento",
+      "Padronanza di Adobe Illustrator e Photoshop",
+      "Interesse o esperienza con strumenti di AI generativa",
+      "Familiarità con Miro e spazi di collaborazione digitale",
+      "Conoscenze base di repeat, placement graphics e applicazione colore",
+      "Attenzione ai dettagli, organizzazione e gestione del tempo",
+      "Buone capacità comunicative e attitudine proattiva"
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Assistente designer – print",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "1-3 anni di esperienza rilevante, obbligatori (stage o ruoli entry-level inclusi)",
+    "languages_it": [
+      "Nessun requisito linguistico esplicito"
+    ],
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per un ruolo negli Stati Uniti, fuori UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-023",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-assistant-designer-r211670",
+    "title": "Assistant Designer",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator"
+    ],
+    "published_at": "2026-05-11",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Designer_R211670",
+    "status": "unverified",
+    "requirements": [
+      "Ricerca di trend globali, silhouette, tessuti e categorie prodotto.",
+      "Assistenza nello sviluppo di concetti e schizzi per la linea prodotto.",
+      "Presentazione delle idee di design a leadership interna e partner cross-funzionali.",
+      "Collaborazione con Merchandising, Produzione, Technical Design, Sourcing, Visual Merchandising e Marketing.",
+      "Supporto nella creazione di tech pack con Produzione e Technical Design.",
+      "Gestione amministrativa e follow-up del processo di design, incluse presentazioni.",
+      "Conoscenza di silhouette, fit, tessuti, costruzione capo, colore, cucito e finiture.",
+      "Buona conoscenza di Adobe Illustrator."
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Assistente designer",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-020",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-assistant-designer-recover-r210173-1",
+    "title": "Assistant Designer, Recover",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "Microsoft Excel"
+    ],
+    "published_at": "2026-04-16",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Assistant-Designer--Recover_R210173-1",
+    "status": "unverified",
+    "requirements": [
+      "Assistere nella progettazione della linea prodotto",
+      "Preparare schizzi e specifiche di base",
+      "Ricercare trend globali, silhouette, tessuti e tecniche",
+      "Sviluppare tech pack con Production e Tech Design",
+      "Conoscere silhouette, fit, tessuti, costruzione capi, colori e cucito",
+      "Buona conoscenza di Adobe Illustrator e Microsoft Excel",
+      "Collaborare con merchandising, produzione, technical design, sourcing, visual merchandising e marketing",
+      "Gestire presentazioni e scadenze"
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Assistente designer, Recover",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "languages_it": [
+      "Nessun requisito linguistico esplicito"
+    ],
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio, con sede negli Stati Uniti.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-022",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-associate-textile-designer-r188538",
+    "title": "Associate Textile Designer",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "NedGraphics",
+      "Microsoft Excel",
+      "MS Office",
+      "Excel"
+    ],
+    "published_at": "2025-05-06",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Associate-Textile-Designer_R188538",
+    "status": "unverified",
+    "requirements": [
+      "Conoscenze di base di sistemi CAD/software/stampanti (NedGraphics, Illustrator, Photoshop)",
+      "Conoscenze di base di design tessile e stampa, color matching e creazione colorway",
+      "Forte organizzazione, gestione del tempo e comunicazione",
+      "Consapevolezza dello sviluppo prodotto dal concept al design finito per tessuti",
+      "Capacità di riconoscere e agire su incoerenze nei dati o risultati",
+      "Supporto allo sviluppo di concetti stagionali di stampa/colore e pattern",
+      "Inserimento di stampe e yarn dye in CAD in più colorway e dimensioni",
+      "Preparazione di pacchetti artwork conformi agli standard di produzione"
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Designer tessile associato",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata; ruolo associato con conoscenze di base",
+    "languages_it": [
+      "Nessun requisito linguistico indicato"
+    ],
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio per un ruolo negli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-021",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
+    "id": "gap-inc-sociate-designer-mens-wovens-r225705",
+    "title": "Associate Designer Mens Wovens",
+    "employer": "Gap Inc.",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "Microsoft Excel"
+    ],
+    "published_at": "2026-12-18",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Associate-Designer-Mens-Wovens_R225705",
+    "status": "unverified",
+    "requirements": [
+      "Ricerca trend globali, silhouette, tessuti e tecniche",
+      "Sviluppo concept e sketch per la linea prodotto",
+      "Presentazione delle idee a leadership e partner cross-funzionali",
+      "Collaborazione con merchandising, produzione, technical design e sourcing",
+      "Creazione di tech pack con produzione e technical design",
+      "Conoscenza di silhouette, fit, costruzione capo, colori e trim",
+      "Uso di Adobe Illustrator e Microsoft Excel",
+      "Gestione di più stagioni e scadenze in ambiente dinamico"
+    ],
+    "first_seen": "2026-12-22T18:25:07Z",
+    "title_it": "Designer associato – uomo, tessuti",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "verification_note": "22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate; la sede è negli Stati Uniti, fuori dall’UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-22T18:25:07Z",
+    "work_authorization": {
+      "checked_at": "2026-12-22T18:25:07Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Gap Inc. (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-026",
+    "brand_website": "https://www.gapinc.com/"
+  },
+  {
     "id": "h-m-group-744000168585009",
     "title": "H&M Kids - Junior Designer - Jersey Baby Boy (temp assignment)",
     "employer": "H&M Group",
