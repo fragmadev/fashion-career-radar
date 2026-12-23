@@ -172,7 +172,7 @@
   {
     "id": "gap-inc-assistant-designer-r211670",
     "title": "Assistant Designer",
-    "employer": "Gap Inc.",
+    "employer": "Banana Republic (gruppo Gap Inc.)",
     "city": "SF",
     "category": "design",
     "contract": "Full time",
@@ -198,8 +198,8 @@
     "country_it": "Stati Uniti",
     "contract_it": "Tempo pieno",
     "experience_it": "Non indicata",
-    "verification_note": "23/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-23T07:18:10Z",
+    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nell'elenco ufficiale (https://www.gapinc.com/en-us/careers/job-search) e nel Workday con candidatura attiva. 22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-23T13:48:38Z",
     "work_authorization": {
       "checked_at": "2026-12-22T18:25:07Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -220,7 +220,7 @@
       "uscis_it": "Non ancora consultato: verifica storica da eseguire"
     },
     "public_code": "US-020",
-    "brand_website": "https://www.gapinc.com/"
+    "brand_website": "https://bananarepublic.gap.com/"
   },
   {
     "id": "gap-inc-assistant-designer-recover-r210173-1",
@@ -343,7 +343,7 @@
   {
     "id": "gap-inc-sociate-designer-mens-wovens-r225705",
     "title": "Associate Designer Mens Wovens",
-    "employer": "Gap Inc.",
+    "employer": "Banana Republic (gruppo Gap Inc.)",
     "city": "SF",
     "category": "design",
     "contract": "Full time",
@@ -370,8 +370,8 @@
     "country_it": "Stati Uniti",
     "contract_it": "Tempo pieno",
     "experience_it": "Non indicata",
-    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nel Workday ufficiale con candidatura attiva. 22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate; la sede è negli Stati Uniti, fuori dall’UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-23T07:18:10Z",
+    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nell'elenco ufficiale (https://www.gapinc.com/en-us/careers/job-search) e nel Workday con candidatura attiva. 22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate; la sede è negli Stati Uniti, fuori dall’UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-23T13:48:38Z",
     "work_authorization": {
       "checked_at": "2026-12-22T18:25:07Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -392,7 +392,7 @@
       "uscis_it": "Non ancora consultato: verifica storica da eseguire"
     },
     "public_code": "US-026",
-    "brand_website": "https://www.gapinc.com/"
+    "brand_website": "https://bananarepublic.gap.com/"
   },
   {
     "id": "h-m-group-744000168585009",
