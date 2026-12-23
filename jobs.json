@@ -466,8 +466,8 @@
     "languages_it": [
       "Inglese richiesto (livello CEFR non indicato)"
     ],
-    "verification_note": "22/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale SmartRecruiters. 21/12/2026: annuncio presente nell'ATS ufficiale (SmartRecruiters) con link di candidatura. Da verificare: Inglese fluente richiesto senza livello CEFR: profilo con B1 certificato, adeguatezza da verificare; Inglese richiesto senza livello CEFR indicato: verificare che il B1 certificato sia sufficiente.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-22T18:17:24Z",
+    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale SmartRecruiters. 21/12/2026: annuncio presente nell'ATS ufficiale (SmartRecruiters) con link di candidatura. Da verificare: Inglese fluente richiesto senza livello CEFR: profilo con B1 certificato, adeguatezza da verificare; Inglese richiesto senza livello CEFR indicato: verificare che il B1 certificato sia sufficiente.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-23T00:17:45Z",
     "public_code": "FR-002",
     "brand_website": "https://www.kiabi.com/"
   },
@@ -538,8 +538,8 @@
     "languages_it": [
       "Nessuna lingua obbligatoria indicata"
     ],
-    "verification_note": "22/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-22T18:17:24Z",
+    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-23T00:17:45Z",
     "work_authorization": {
       "checked_at": "2026-12-19T00:21:28Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -1751,7 +1751,7 @@
     "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
     "status": "unverified",
     "first_seen": "2026-12-11T00:18:22.701Z",
-    "checked_at": "2026-12-22T18:17:24Z",
+    "checked_at": "2026-12-23T00:17:45Z",
     "verified_at": "2026-12-11T00:18:22.701Z",
     "public_code": "US-013",
     "title_it": "Assistente designer tessile e colore CAD",
@@ -1764,7 +1764,7 @@
       "Test Farnsworth-Munsell 100 Hue richiesto",
       "Disponibilità a imparare NedGraphics"
     ],
-    "verification_note": "22/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
+    "verification_note": "23/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 16/12/2026: elenco aziendale Greenhouse indicizzato oggi e descrizione ufficiale reperibili; fonte secondaria segnala presenza alle 08:17 UTC. Modulo finale, titolo di studio e sponsorizzazione da confermare; timestamp storici preservati.",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Perry Ellis International, Inc. (entità indicata nell’annuncio; contratto da confermare)",
