@@ -1,5 +1,62 @@
 [
   {
+    "id": "banana-republic-gruppo-g-ting-banana-republic-factory-r218066",
+    "title": "Associate Designer, Outerwear & Suiting - Banana Republic Factory",
+    "employer": "Banana Republic (gruppo Gap Inc.)",
+    "city": "SF",
+    "category": "design",
+    "contract": "Full time",
+    "software": [
+      "Adobe Illustrator",
+      "Microsoft Excel"
+    ],
+    "published_at": "2026-09-10",
+    "application_url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Associate-Designer--Outerwear---Suiting---Banana-Republic-Factory_R218066",
+    "status": "unverified",
+    "requirements": [
+      "Conoscenza di Adobe Illustrator e Microsoft Excel",
+      "Capacità di ricerca trend globali, silhouette, tessuti e tecniche",
+      "Sviluppo concept e sketch per la linea prodotto",
+      "Presentazione delle idee a leadership interna e partner cross-functional",
+      "Collaborazione con Merchandising, Produzione e Tech Design per tech pack e fit",
+      "Conoscenza di costruzione capi, cuciture, colori e finiture",
+      "Gestione di più stagioni e scadenze in ambiente dinamico",
+      "Buone capacità comunicative e problem solving creativo"
+    ],
+    "first_seen": "2026-12-23T18:25:11Z",
+    "title_it": "Designer associato – capospalla e sartoria",
+    "city_it": "SF",
+    "country_it": "Stati Uniti",
+    "contract_it": "Tempo pieno",
+    "experience_it": "Non indicata",
+    "languages_it": [
+      "Non indicate"
+    ],
+    "verification_note": "23/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
+    "checked_at": "2026-12-23T18:25:11Z",
+    "work_authorization": {
+      "checked_at": "2026-12-23T18:25:11Z",
+      "lca_it": "Non ancora consultato: verifica storica da eseguire",
+      "legal_employer": "Banana Republic (gruppo Gap Inc.) (entità legale da confermare)",
+      "note_it": "Controllo automatico del testo dell'annuncio; nessun dato governativo verificato dal motore.",
+      "requirement_it": "Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio",
+      "sources": [
+        {
+          "label": "USCIS H-1B Employer Data Hub",
+          "url": "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"
+        },
+        {
+          "label": "DOL OFLC – dati LCA",
+          "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+        }
+      ],
+      "sponsorship": "unknown",
+      "uscis_it": "Non ancora consultato: verifica storica da eseguire"
+    },
+    "public_code": "US-027",
+    "brand_website": "https://bananarepublic.gap.com/"
+  },
+  {
     "id": "gap-inc-assistant-designer-handbags-r223172",
     "title": "Assistant Designer, Handbags",
     "employer": "Gap Inc.",
@@ -1155,7 +1212,7 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Esperienza nella mansione oppure formazione in moda e abbigliamento",
     "verification_note": "23/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: copia WorkMundi del 9 dicembre ancora indicizzata; fonte originale e candidatura non confermate. Timestamp storico conservato.",
-    "checked_at": "2026-12-23T11:48:27Z",
+    "checked_at": "2026-12-23T18:19:01Z",
     "public_code": "IT-005",
     "brand_website": "https://www.adhr.it/"
   },
@@ -1427,7 +1484,7 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "23/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: titolo esatto Assistant Designer, Lucky Brand Women’s presente nell’elenco StyleCareers, pubblicato 08/12. Dettaglio individuale, requisiti e sponsorship non verificati.",
-    "checked_at": "2026-12-23T11:48:27Z",
+    "checked_at": "2026-12-23T18:19:01Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Lucky Brand (entità legale non confermata)",
@@ -1604,7 +1661,7 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Non accertata",
     "verification_note": "23/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: annuncio anonimo nuovamente indicizzato su Jobsora Campania, Casagiove, alta moda sposa. Identità del datore, data originale, requisiti completi e candidatura non confermati; possibile ripubblicazione di annuncio precedente.",
-    "checked_at": "2026-12-23T11:48:27Z",
+    "checked_at": "2026-12-23T18:19:01Z",
     "public_code": "IT-002"
   },
   {
