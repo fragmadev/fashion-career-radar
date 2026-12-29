@@ -196,7 +196,7 @@
     "contract_it": "Tempo pieno",
     "experience_it": "Non indicata",
     "verification_note": "24/12/2026 (controllo automatico): Annuncio presente nell'elenco ufficiale (https://www.gapinc.com/en-us/careers/job-search) e nel Workday con candidatura attiva. 22/12/2026: annuncio presente nell'ATS ufficiale (Workday) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Autorizzazione al lavoro e sponsorizzazione del visto non indicate per gli USA.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-24T02:19:40Z",
+    "checked_at": "2026-12-24T08:20:02Z",
     "work_authorization": {
       "checked_at": "2026-12-22T18:25:07Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -346,7 +346,7 @@
       "Inglese richiesto (livello CEFR non indicato)"
     ],
     "verification_note": "24/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale SmartRecruiters. 21/12/2026: annuncio presente nell'ATS ufficiale (SmartRecruiters) con link di candidatura. Da verificare: Inglese fluente richiesto senza livello CEFR: profilo con B1 certificato, adeguatezza da verificare; Inglese richiesto senza livello CEFR indicato: verificare che il B1 certificato sia sufficiente.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-24T01:49:37Z",
+    "checked_at": "2026-12-24T08:20:02Z",
     "public_code": "FR-002",
     "brand_website": "https://www.kiabi.com/"
   },
@@ -360,7 +360,7 @@
     "published_at": "2026-12-08",
     "verified_at": "2026-12-24T03:19:44Z",
     "application_url": "https://jobs.smartrecruiters.com/HMGroup/744000165977619-junior-product-developer-to-h-m-open-application?oga=true",
-    "status": "active",
+    "status": "unverified",
     "requirements": [
       "Esperienza in sviluppo prodotto, buying o retail moda",
       "Formazione rilevante in moda, buying o sviluppo prodotto",
@@ -380,6 +380,7 @@
     "languages_it": [
       "Inglese: CV in inglese richiesto; livello CEFR non indicato"
     ],
+    "verification_note": "Ultima verifica completa il 24/12/2026: ricontrollo in corso, annuncio mantenuto in attesa di conferma.",
     "checked_at": "2026-12-24T03:19:44Z",
     "public_code": "SE-004",
     "brand_website": "https://hmgroup.com/"
@@ -418,7 +419,7 @@
       "Nessuna lingua obbligatoria indicata"
     ],
     "verification_note": "24/12/2026 (controllo automatico): Annuncio presente nell'ATS ufficiale Greenhouse. 19/12/2026: annuncio presente nell'ATS ufficiale (Greenhouse) con link di candidatura. Da verificare: Autorizzazione al lavoro e sponsorizzazione del visto non indicate nell'annuncio; Sponsorizzazione o autorizzazione al lavoro non indicate fuori dall'UE/SEE.. Requisiti estratti automaticamente con revisione AI: fa fede l'annuncio originale.",
-    "checked_at": "2026-12-24T01:49:37Z",
+    "checked_at": "2026-12-24T08:20:02Z",
     "work_authorization": {
       "checked_at": "2026-12-19T00:21:28Z",
       "lca_it": "Non ancora consultato: verifica storica da eseguire",
@@ -1379,7 +1380,7 @@
     "country_it": "Stati Uniti",
     "experience_it": "Classificato a livello iniziale dal portale; requisiti esatti da verificare",
     "verification_note": "24/12/2026 (controllo automatico): Annuncio ancora presente sulla fonte (titolo/dati strutturati trovati). 15/12/2026: titolo esatto Assistant Fashion Designer - Athleisure presente nell’elenco StyleCareers, pubblicato 01/12. Dettaglio individuale, requisiti e sponsorship non verificati.",
-    "checked_at": "2026-12-24T01:49:37Z",
+    "checked_at": "2026-12-24T08:20:02Z",
     "work_authorization": {
       "sponsorship": "unknown",
       "legal_employer": "Reflex Performance Resources, Inc. (entità da confermare)",
@@ -1630,7 +1631,7 @@
     "application_url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4728296006",
     "status": "unverified",
     "first_seen": "2026-12-11T00:18:22.701Z",
-    "checked_at": "2026-12-24T01:49:37Z",
+    "checked_at": "2026-12-24T08:20:02Z",
     "verified_at": "2026-12-11T00:18:22.701Z",
     "public_code": "US-013",
     "title_it": "Assistente designer tessile e colore CAD",
